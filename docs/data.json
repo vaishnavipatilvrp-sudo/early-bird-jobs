@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-11-30T20:53:07.571568+00:00",
+  "generated_at": "2026-11-30T23:10:53.945099+00:00",
   "jobs": [
+    {
+      "job_id": "lever_spotify_e06c4730-59e6-42d0-997c-1c51d863d33b",
+      "employer_name": "Spotify",
+      "job_title": "Senior Machine Learning Engineer, Personalization",
+      "location": "New York, NY",
+      "apply_link": "https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b",
+      "posted_at": "2026-11-30T20:51:11.012000+00:00",
+      "category": "ML / AI Engineer",
+      "source": "lever"
+    },
     {
       "job_id": "ashby_openai_9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
       "employer_name": "OpenAI",
@@ -10,6 +20,26 @@
       "posted_at": "2026-11-30T17:59:02.376+00:00",
       "category": "Software Engineer",
       "source": "ashby"
+    },
+    {
+      "job_id": "greenhouse_discord_8761356002",
+      "employer_name": "Discord (bonus, not on your original list)",
+      "job_title": "Engineering Manager, Machine Learning - Safety",
+      "location": "San Francisco Bay Area or Remote (U.S.)",
+      "apply_link": "https://job-boards.greenhouse.io/discord/jobs/8761356002",
+      "posted_at": "2026-11-30T16:42:53-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_discord_8945979002",
+      "employer_name": "Discord (bonus, not on your original list)",
+      "job_title": "Staff Software Engineer, Safety Processing",
+      "location": "San Francisco Bay Area or Remote (U.S.)",
+      "apply_link": "https://job-boards.greenhouse.io/discord/jobs/8945979002",
+      "posted_at": "2026-11-30T16:42:23-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_pinterest_8386360",
@@ -48,146 +78,6 @@
       "location": "San Francisco, CA, US; Palo Alto, CA, US",
       "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387",
       "posted_at": "2026-11-30T13:09:45-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_waymo_8396989",
-      "employer_name": "Waymo",
-      "job_title": "Staff Software Engineer, Field Response",
-      "location": "Mountain View, CA, USA",
-      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8396989",
-      "posted_at": "2026-11-30T12:08:31-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258593",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer (L4)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "posted_at": "2026-11-30T12:00:07-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258589",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
-      "posted_at": "2026-11-30T11:59:57-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258587",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer (L3)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "posted_at": "2026-11-30T11:59:46-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8240288",
-      "employer_name": "Twilio",
-      "job_title": "Staff Software Engineer (L4)",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
-      "posted_at": "2026-11-30T11:59:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258581",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
-      "posted_at": "2026-11-30T11:58:21-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258573",
-      "employer_name": "Twilio",
-      "job_title": "Software Engineer",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258573",
-      "posted_at": "2026-11-30T11:58:05-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8405809",
-      "employer_name": "Twilio",
-      "job_title": "Software Engineer (L2) Supernetwork",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405809",
-      "posted_at": "2026-11-30T11:54:56-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8405807",
-      "employer_name": "Twilio",
-      "job_title": "Software Engineer (L2) SuperNetwork",
-      "location": "Remote - Estonia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
-      "posted_at": "2026-11-30T11:54:53-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8393933",
-      "employer_name": "Twilio",
-      "job_title": "Staff Data Engineer",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-      "posted_at": "2026-11-30T11:53:12-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_7600792",
-      "employer_name": "Stripe",
-      "job_title": "Software Engineer, Experimental Projects",
-      "location": "New York City",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=7600792",
-      "posted_at": "2026-11-30T11:51:17-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8278991",
-      "employer_name": "Coinbase",
-      "job_title": "Software Engineer-1, Money Movement ",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991",
-      "posted_at": "2026-11-30T11:32:01-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_cloudflare_8243201",
-      "employer_name": "Cloudflare (bonus, not on your original list)",
-      "job_title": "Senior Software Engineer - Security Platform",
-      "location": "Distributed",
-      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8243201?gh_jid=8243201",
-      "posted_at": "2026-11-30T11:01:37-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_cloudflare_8263016",
-      "employer_name": "Cloudflare (bonus, not on your original list)",
-      "job_title": "Senior Software Engineer - Kubernetes Platform",
-      "location": "Distributed; Hybrid",
-      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8263016?gh_jid=8263016",
-      "posted_at": "2026-11-30T10:52:43-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
