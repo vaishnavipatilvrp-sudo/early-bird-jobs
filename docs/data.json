@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:51:17.551879+00:00",
+  "generated_at": "2026-12-02T15:30:47.054274+00:00",
   "jobs": [
     {
       "job_id": "ashby_openai_0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
@@ -10,6 +10,106 @@
       "posted_at": "2026-12-02T12:23:38.708+00:00",
       "category": "ML / AI Engineer",
       "source": "ashby"
+    },
+    {
+      "job_id": "greenhouse_twilio_8258593",
+      "employer_name": "Twilio",
+      "job_title": "Staff Machine Learning Engineer (L4)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+      "posted_at": "2026-12-02T10:29:38-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8258589",
+      "employer_name": "Twilio",
+      "job_title": "Staff Machine Learning Engineer",
+      "location": "Remote - Ontario, Canada (DNU)",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
+      "posted_at": "2026-12-02T10:29:31-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8258587",
+      "employer_name": "Twilio",
+      "job_title": "Machine Learning Engineer (L3)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+      "posted_at": "2026-12-02T10:29:20-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8240288",
+      "employer_name": "Twilio",
+      "job_title": "Staff Software Engineer (L4)",
+      "location": "Remote - Ireland",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
+      "posted_at": "2026-12-02T10:29:04-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8258581",
+      "employer_name": "Twilio",
+      "job_title": "Staff Machine Learning Engineer",
+      "location": "Remote - Ontario, Canada (DNU)",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
+      "posted_at": "2026-12-02T10:28:38-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8405809",
+      "employer_name": "Twilio",
+      "job_title": "Software Engineer (L2) Supernetwork",
+      "location": "Remote - Ireland",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405809",
+      "posted_at": "2026-12-02T10:25:05-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8405807",
+      "employer_name": "Twilio",
+      "job_title": "Software Engineer (L2) SuperNetwork",
+      "location": "Remote - Estonia",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
+      "posted_at": "2026-12-02T10:25:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8393933",
+      "employer_name": "Twilio",
+      "job_title": "Staff Data Engineer",
+      "location": "Remote - Ireland",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+      "posted_at": "2026-12-02T10:23:49-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_stripe_8404115",
+      "employer_name": "Stripe",
+      "job_title": "Staff Software Engineer, Mobile Development Productivity",
+      "location": "na",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=8404115",
+      "posted_at": "2026-12-02T09:54:20-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8349028",
+      "employer_name": "Coinbase",
+      "job_title": "Senior Software Engineer, Native Mobile - International",
+      "location": "Remote - Singapore",
+      "apply_link": "https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028",
+      "posted_at": "2026-12-02T09:18:09-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_databricks_8569392002",
