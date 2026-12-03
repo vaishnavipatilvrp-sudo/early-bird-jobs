@@ -1,133 +1,93 @@
 {
-  "generated_at": "2026-12-03T00:14:18.787504+00:00",
+  "generated_at": "2026-12-03T12:21:59.190446+00:00",
   "jobs": [
     {
-      "job_id": "ashby_openai_3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
-      "employer_name": "OpenAI",
-      "job_title": "Frontend Software Engineer, Dots",
-      "location": "New York City",
-      "apply_link": "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
-      "posted_at": "2026-12-02T20:57:05.478+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8143205",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Software Engineer, Machine Learning",
-      "location": "San Francisco, CA; New York, NY; Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8143205",
-      "posted_at": "2026-12-02T19:11:37-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8267151",
-      "employer_name": "Coinbase",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8267151?gh_jid=8267151",
-      "posted_at": "2026-12-02T19:02:06-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8399363",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Machine Learning Scientist, Applied Causal Inference",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8399363",
-      "posted_at": "2026-12-02T18:56:10-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8279145",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Machine Learning Engineer, New Verticals Agentic Foundations",
-      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; NewYork, NY",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8279145",
-      "posted_at": "2026-12-02T18:55:03-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_instacart_8439830",
-      "employer_name": "Instacart",
-      "job_title": "Senior Software Engineer II - Ads Quality",
-      "location": "United States - Remote",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8439830",
-      "posted_at": "2026-12-02T18:34:29-05:00",
+      "job_id": "greenhouse_mongodb_8371679",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Database Integration and Observability",
+      "location": "Cork, Ireland; Dublin, Ireland",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8371679",
+      "posted_at": "2026-12-03T07:20:33-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_instacart_8439829",
-      "employer_name": "Instacart",
-      "job_title": "Senior Software Engineer II, Ads Data Solutions Engineering",
-      "location": "United States - Remote",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8439829",
-      "posted_at": "2026-12-02T18:34:27-05:00",
+      "job_id": "greenhouse_cloudflare_8431866",
+      "employer_name": "Cloudflare (bonus, not on your original list)",
+      "job_title": "Senior Software Engineer, CockroachDB",
+      "location": "In-Office",
+      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866",
+      "posted_at": "2026-12-03T06:31:24-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_databricks_8716192002",
+      "job_id": "greenhouse_mongodb_8435741",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Billing Platform",
+      "location": "Dublin, Ireland",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8435741",
+      "posted_at": "2026-12-03T06:08:52-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8916552002",
       "employer_name": "Databricks",
-      "job_title": "Staff Developer Advocate, AI and Machine Learning",
-      "location": "San Francisco, California",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002",
-      "posted_at": "2026-12-02T17:53:11-05:00",
-      "category": "ML / AI Engineer",
+      "job_title": "Senior Forward Deployed Engineer (Full Stack Engineer)",
+      "location": "London, United Kingdom",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8916552002",
+      "posted_at": "2026-12-03T04:25:33-05:00",
+      "category": "Other",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_lyft_8938458002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Data Scientist, Autonomous Vehicles",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002",
-      "posted_at": "2026-12-02T17:33:09-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8247246",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Machine Learning Engineer, Content Understanding ",
-      "location": "San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
-      "posted_at": "2026-12-02T17:07:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5499340008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008",
-      "posted_at": "2026-12-02T16:18:34-05:00",
+      "job_id": "greenhouse_databricks_8910850002",
+      "employer_name": "Databricks",
+      "job_title": "Forward Deployed Software Engineering Manager",
+      "location": "London, United Kingdom",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002",
+      "posted_at": "2026-12-03T04:25:30-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_anthropic_5310731008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Capacity Engineering",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008",
-      "posted_at": "2026-12-02T16:12:14-05:00",
+      "job_id": "greenhouse_databricks_8782216002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
+      "location": "Belgrade, Serbia; Munich, Germany; Z\u00fcrich, Switzerland",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002",
+      "posted_at": "2026-12-03T04:25:23-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8692962002",
+      "employer_name": "Databricks",
+      "job_title": "Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services) ",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002",
+      "posted_at": "2026-12-03T04:25:19-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8438101",
+      "employer_name": "MongoDB",
+      "job_title": "Senior Software Engineer",
+      "location": "Dublin, Ireland",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8438101",
+      "posted_at": "2026-12-03T03:46:15-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_anthropic_5499346008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008",
-      "posted_at": "2026-12-02T16:01:05-05:00",
+      "job_id": "greenhouse_stripe_8318509",
+      "employer_name": "Stripe",
+      "job_title": "Software Engineer",
+      "location": "Taiwan",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=8318509",
+      "posted_at": "2026-12-03T03:23:39-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -137,17 +97,7 @@
       "job_title": "Engineering Manager, Machine Learning",
       "location": "San Francisco, CA",
       "apply_link": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726",
-      "posted_at": "2026-12-02T15:34:23-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_7826337",
-      "employer_name": "Airbnb",
-      "job_title": "Machine Learning Engineer, Assistance Engineering",
-      "location": "Remote-USA",
-      "apply_link": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -157,7 +107,17 @@
       "job_title": "Machine Learning Engineer, Assistance Engineering",
       "location": "China",
       "apply_link": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7826337",
+      "employer_name": "Airbnb",
+      "job_title": "Machine Learning Engineer, Assistance Engineering",
+      "location": "Remote-USA",
+      "apply_link": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -167,7 +127,7 @@
       "job_title": "Principal Machine Learning Engineer- LLM Fine-tuning and Optimization ",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/7955579?gh_jid=7955579",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -177,7 +137,7 @@
       "job_title": "Senior Data Scientist, Guest & Host",
       "location": "Remote",
       "apply_link": "https://careers.airbnb.com/positions/7662244?gh_jid=7662244",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Data Scientist",
       "source": "greenhouse"
     },
@@ -187,7 +147,7 @@
       "job_title": "Senior Data Scientist, People Analytics & Research",
       "location": "Remote - USA",
       "apply_link": "https://careers.airbnb.com/positions/8301515?gh_jid=8301515",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Data Scientist",
       "source": "greenhouse"
     },
@@ -197,7 +157,7 @@
       "job_title": "Senior Machine Learning Engineer, Assistance Engineering",
       "location": "China",
       "apply_link": "https://careers.airbnb.com/positions/7975743?gh_jid=7975743",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -207,7 +167,7 @@
       "job_title": "Senior Machine Learning Engineer, Assistance Foundations",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -217,17 +177,7 @@
       "job_title": "Senior Machine Learning Engineer, Relevance",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8351417?gh_jid=8351417",
-      "posted_at": "2026-12-02T15:34:23-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8232153",
-      "employer_name": "Airbnb",
-      "job_title": "Senior Machine Learning Engineer, Trust",
-      "location": "San Francisco, CA",
-      "apply_link": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -237,7 +187,17 @@
       "job_title": "Senior Machine Learning Engineer, Trust",
       "location": "San Francisco, CA",
       "apply_link": "https://careers.airbnb.com/positions/8130355?gh_jid=8130355",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8232153",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Machine Learning Engineer, Trust",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -247,7 +207,7 @@
       "job_title": "Senior Mobile Software Engineer, Quality Engineering",
       "location": "Brazil - Remote",
       "apply_link": "https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -257,7 +217,7 @@
       "job_title": "Senior Software Engineer, Analytics Infrastructure",
       "location": "Brazil",
       "apply_link": "https://careers.airbnb.com/positions/8263282?gh_jid=8263282",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -267,7 +227,7 @@
       "job_title": "Senior Software Engineer, Experimentation Interfaces",
       "location": "Brazil",
       "apply_link": "https://careers.airbnb.com/positions/8325603?gh_jid=8325603",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -277,7 +237,7 @@
       "job_title": "Senior Software Engineer, Experimentation Platform",
       "location": "Brazil",
       "apply_link": "https://careers.airbnb.com/positions/8334880?gh_jid=8334880",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -287,7 +247,7 @@
       "job_title": "Senior Software Engineer, iOS Platform",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8262812?gh_jid=8262812",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -297,7 +257,7 @@
       "job_title": "Senior Software Engineer, Marketing Technology",
       "location": "San Francisco, CA",
       "apply_link": "https://careers.airbnb.com/positions/8347087?gh_jid=8347087",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -307,7 +267,7 @@
       "job_title": "Senior Software Engineer, Service Tools   ",
       "location": "Brazil",
       "apply_link": "https://careers.airbnb.com/positions/8024057?gh_jid=8024057",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -317,7 +277,7 @@
       "job_title": "Senior Staff Data Scientist, Guest & Host",
       "location": "Remote",
       "apply_link": "https://careers.airbnb.com/positions/7107054?gh_jid=7107054",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Data Scientist",
       "source": "greenhouse"
     },
@@ -327,7 +287,7 @@
       "job_title": "Senior Staff Machine Learning Engineer, Data & Eval",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/6757302?gh_jid=6757302",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -337,7 +297,7 @@
       "job_title": "Senior Staff Machine Learning Engineer, Post Training",
       "location": "Remote - USA",
       "apply_link": "https://careers.airbnb.com/positions/7858738?gh_jid=7858738",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -347,7 +307,7 @@
       "job_title": "Senior Staff Machine Learning Engineer, Trust",
       "location": "Remote - USA",
       "apply_link": "https://careers.airbnb.com/positions/7592146?gh_jid=7592146",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -357,7 +317,7 @@
       "job_title": "Senior Staff Software Engineer, Marketing Technology",
       "location": "Remote, USA",
       "apply_link": "https://careers.airbnb.com/positions/8095365?gh_jid=8095365",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -367,7 +327,7 @@
       "job_title": "Senior Staff Software Engineer, Payments",
       "location": "Remote - Bengaluru, India",
       "apply_link": "https://careers.airbnb.com/positions/7525479?gh_jid=7525479",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -377,17 +337,7 @@
       "job_title": "Software Engineer, Analytics Infrastructure",
       "location": "Brazil",
       "apply_link": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
-      "posted_at": "2026-12-02T15:34:23-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8360478",
-      "employer_name": "Airbnb",
-      "job_title": "Software Engineering Intern (BS/MS)",
-      "location": "San Francisco, California",
-      "apply_link": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -397,7 +347,7 @@
       "job_title": "Staff Data Scientist, Marketplace Intelligence and Forecasting",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/7705262?gh_jid=7705262",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Data Scientist",
       "source": "greenhouse"
     },
@@ -407,7 +357,7 @@
       "job_title": "Staff Data Scientist - Martech Platform (ML/Algos)",
       "location": "Remote - USA",
       "apply_link": "https://careers.airbnb.com/positions/8350696?gh_jid=8350696",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Data Scientist",
       "source": "greenhouse"
     },
@@ -417,7 +367,7 @@
       "job_title": "Staff Machine Learning Engineer, AI Platform",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8412761?gh_jid=8412761",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -427,7 +377,7 @@
       "job_title": "Staff Machine Learning Engineer, Assistance Engineering",
       "location": "San Francisco, CA",
       "apply_link": "https://careers.airbnb.com/positions/8024316?gh_jid=8024316",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -437,7 +387,7 @@
       "job_title": "Staff Machine Learning Engineer, Traffic Intelligence",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8129371?gh_jid=8129371",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
@@ -447,7 +397,7 @@
       "job_title": "Staff Software Engineer, Cloud Infrastructure ",
       "location": "Remote, USA",
       "apply_link": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -457,7 +407,7 @@
       "job_title": "Staff Software Engineer, Data Authoring",
       "location": "USA",
       "apply_link": "https://careers.airbnb.com/positions/8242248?gh_jid=8242248",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -467,7 +417,7 @@
       "job_title": "Staff Software Engineer, Data Warehouse",
       "location": "USA",
       "apply_link": "https://careers.airbnb.com/positions/8197715?gh_jid=8197715",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -477,7 +427,7 @@
       "job_title": "Staff Software Engineer, Guest & Host",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/7528577?gh_jid=7528577",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -487,7 +437,7 @@
       "job_title": "Staff Software Engineer - Hosting Services",
       "location": "London, United Kingdom",
       "apply_link": "https://careers.airbnb.com/positions/8281533?gh_jid=8281533",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -497,7 +447,7 @@
       "job_title": "Staff Software Engineer, iOS Platform",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8262769?gh_jid=8262769",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -507,7 +457,7 @@
       "job_title": "Staff Software Engineer, Payments (AirCover Insurance Platform)",
       "location": "Remote - USA",
       "apply_link": "https://careers.airbnb.com/positions/8259526?gh_jid=8259526",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -517,7 +467,7 @@
       "job_title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
       "location": "United States",
       "apply_link": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
-      "posted_at": "2026-12-02T15:34:23-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -527,67 +477,7 @@
       "job_title": "Staff Software Engineer, Service Tools",
       "location": "USA",
       "apply_link": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
-      "posted_at": "2026-12-02T15:34:23-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5392335008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Claude for Platforms",
-      "location": "San Francisco, CA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5392335008",
-      "posted_at": "2026-12-02T15:11:44-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_block_5426213008",
-      "employer_name": "Block",
-      "job_title": "Software Engineer, Payment Interfaces",
-      "location": "Bay Area, CA, United States of America",
-      "apply_link": "http://block.xyz/careers/jobs/5426213008?gh_jid=5426213008",
-      "posted_at": "2026-12-02T14:55:32-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5499334008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Internal Tooling Platform",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008",
-      "posted_at": "2026-12-02T14:44:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_block_5499406008",
-      "employer_name": "Block",
-      "job_title": "Staff Data Scientist, Risk and Support",
-      "location": "Bay Area, CA, United States of America",
-      "apply_link": "http://block.xyz/careers/jobs/5499406008?gh_jid=5499406008",
-      "posted_at": "2026-12-02T14:38:53-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_instacart_8141533",
-      "employer_name": "Instacart",
-      "job_title": "Senior Software Engineer II, Marketing Enablement & Technology",
-      "location": "United States - Remote",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8141533",
-      "posted_at": "2026-12-02T13:34:16-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_instacart_8141535",
-      "employer_name": "Instacart",
-      "job_title": "Senior Software Engineer II, Marketing Enablement & Technology",
-      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8141535",
-      "posted_at": "2026-12-02T13:34:16-05:00",
+      "posted_at": "2026-12-03T01:52:23-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
