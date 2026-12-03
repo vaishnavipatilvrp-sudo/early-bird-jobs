@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:00:42.965157+00:00",
+  "generated_at": "2026-12-03T20:05:13.048097+00:00",
   "jobs": [
     {
       "job_id": "lever_spotify_ae1009f2-ac77-47ea-90c0-e2f88b2019b2",
@@ -10,6 +10,96 @@
       "posted_at": "2026-12-03T15:45:52.982000+00:00",
       "category": "ML / AI Engineer",
       "source": "lever"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8243517",
+      "employer_name": "Coinbase",
+      "job_title": "Senior Software Engineer, Backend (Retail Spot)",
+      "location": "Remote - Canada",
+      "apply_link": "https://www.coinbase.com/careers/positions/8243517?gh_jid=8243517",
+      "posted_at": "2026-12-03T15:01:58-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5485151008",
+      "employer_name": "Block",
+      "job_title": "Sales Compensation Systems & Data Engineer",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5485151008?gh_jid=5485151008",
+      "posted_at": "2026-12-03T14:35:57-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5457716008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff Software Engineer, Finance Engineering",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5457716008",
+      "posted_at": "2026-12-03T14:32:31-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_instacart_8443378",
+      "employer_name": "Instacart",
+      "job_title": "Software Engineer II - Core Experience, Growth",
+      "location": "(Canada - Remote (ON, AB, BC, or NS Only))",
+      "apply_link": "https://instacart.careers/job/?gh_jid=8443378",
+      "posted_at": "2026-12-03T14:04:18-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8026211",
+      "employer_name": "Twilio",
+      "job_title": "Software Engineer, Platform Access (L2)",
+      "location": "Remote - US",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8026211",
+      "posted_at": "2026-12-03T13:58:20-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8247182",
+      "employer_name": "Twilio",
+      "job_title": "Software Engineer (L2) Messaging Channels Team ",
+      "location": "Remote - US",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
+      "posted_at": "2026-12-03T13:57:59-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5477652008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, Consumer",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5477652008",
+      "posted_at": "2026-12-03T13:33:33-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8431792",
+      "employer_name": "Coinbase",
+      "job_title": "Software Engineer",
+      "location": "Remote - USA",
+      "apply_link": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
+      "posted_at": "2026-12-03T13:25:05-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8431811",
+      "employer_name": "Coinbase",
+      "job_title": "Staff Software Engineer, Security Platform",
+      "location": "Remote - USA",
+      "apply_link": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811",
+      "posted_at": "2026-12-03T12:18:14-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_twilio_8258593",
@@ -198,136 +288,6 @@
       "location": "Remote - US",
       "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/7782805",
       "posted_at": "2026-12-03T09:40:45-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8303020002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Staff Software Engineer - Delta",
-      "location": "London, United Kingdom",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
-      "posted_at": "2026-12-03T08:59:30-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8303017002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Staff Software Engineer - Delta",
-      "location": "Z\u00fcrich, Switzerland",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002",
-      "posted_at": "2026-12-03T08:59:12-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8303015002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Staff Software Engineer - Delta",
-      "location": "Amsterdam, Netherlands",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
-      "posted_at": "2026-12-03T08:58:52-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8303014002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Staff Software Engineer - Delta",
-      "location": "Aarhus, Denmark",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002",
-      "posted_at": "2026-12-03T08:57:55-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_7319791002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Staff Software Engineer - Delta",
-      "location": "Berlin, Germany",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
-      "posted_at": "2026-12-03T08:57:24-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8371679",
-      "employer_name": "MongoDB",
-      "job_title": "Software Engineer 3, Database Integration and Observability",
-      "location": "Cork, Ireland; Dublin, Ireland",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8371679",
-      "posted_at": "2026-12-03T08:37:54-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8012814002",
-      "employer_name": "Databricks",
-      "job_title": "Staff Software Engineer - Backend",
-      "location": "Belgrade, Serbia",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002",
-      "posted_at": "2026-12-03T08:25:21-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8012803002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Software Engineer - Backend",
-      "location": "Belgrade, Serbia",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002",
-      "posted_at": "2026-12-03T08:22:35-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8139750",
-      "employer_name": "Coinbase",
-      "job_title": "Software Engineer, Wallets, Liquidity and Bridging Team",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750",
-      "posted_at": "2026-12-03T08:16:31-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8012650002",
-      "employer_name": "Databricks",
-      "job_title": "Software Engineer - Backend",
-      "location": "Belgrade, Serbia",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002",
-      "posted_at": "2026-12-03T08:05:16-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8435738",
-      "employer_name": "MongoDB",
-      "job_title": "Senior Software Engineer",
-      "location": "Dublin",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8435738",
-      "posted_at": "2026-12-03T07:22:59-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_cloudflare_8431866",
-      "employer_name": "Cloudflare (bonus, not on your original list)",
-      "job_title": "Senior Software Engineer, CockroachDB",
-      "location": "In-Office",
-      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866",
-      "posted_at": "2026-12-03T06:31:24-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8435741",
-      "employer_name": "MongoDB",
-      "job_title": "Software Engineer 3, Billing Platform",
-      "location": "Dublin, Ireland",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8435741",
-      "posted_at": "2026-12-03T06:08:52-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
