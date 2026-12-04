@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:46:32.783065+00:00",
+  "generated_at": "2026-12-04T18:48:54.329026+00:00",
   "jobs": [
     {
       "job_id": "ashby_openai_8ddb799f-f0c7-4df8-9665-5016a1f39da3",
@@ -62,21 +62,21 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_instacart_8407367",
-      "employer_name": "Instacart",
-      "job_title": "Business Intelligence Manager II",
-      "location": "United States - Remote",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8407367",
-      "posted_at": "2026-12-04T13:43:10-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
       "job_id": "greenhouse_instacart_8407369",
       "employer_name": "Instacart",
       "job_title": "Business Intelligence Manager II",
       "location": "Canada - Remote (ON, AB, BC, or NS Only)",
       "apply_link": "https://instacart.careers/job/?gh_jid=8407369",
+      "posted_at": "2026-12-04T13:43:10-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_instacart_8407367",
+      "employer_name": "Instacart",
+      "job_title": "Business Intelligence Manager II",
+      "location": "United States - Remote",
+      "apply_link": "https://instacart.careers/job/?gh_jid=8407367",
       "posted_at": "2026-12-04T13:43:10-05:00",
       "category": "Other",
       "source": "greenhouse"
