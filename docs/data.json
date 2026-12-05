@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:36:25.985201+00:00",
+  "generated_at": "2026-12-05T02:17:28.240767+00:00",
   "jobs": [
     {
       "job_id": "ashby_openai_cc51d660-e03a-498f-bd45-44525ba3dffa",
@@ -20,6 +20,16 @@
       "posted_at": "2026-12-04T22:39:17.430+00:00",
       "category": "Data Scientist",
       "source": "ashby"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5458794008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, Platform Safety",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
+      "posted_at": "2026-12-04T20:42:06-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_waymo_8211704",
@@ -128,46 +138,6 @@
       "location": "Remote - USA",
       "apply_link": "https://www.coinbase.com/careers/positions/8241752?gh_jid=8241752",
       "posted_at": "2026-12-04T15:46:44-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5285246008",
-      "employer_name": "Anthropic",
-      "job_title": "Research Engineer/Research Scientist, Computer Use",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
-      "posted_at": "2026-12-04T15:12:34-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_instacart_8447856",
-      "employer_name": "Instacart",
-      "job_title": "Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team",
-      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8447856",
-      "posted_at": "2026-12-04T14:56:59-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8055266",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Software Engineer, Serving Infrastructure",
-      "location": "Palo Alto, CA, US; San Francisco, CA, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266",
-      "posted_at": "2026-12-04T14:41:55-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8336944",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Software Engineer, Delivery Infrastructure",
-      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
-      "posted_at": "2026-12-04T14:40:31-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
