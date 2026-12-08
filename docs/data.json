@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-08T03:59:05.609129+00:00",
+  "generated_at": "2026-12-08T04:50:22.065422+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_databricks_8967979002",
+      "employer_name": "Databricks",
+      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-07T23:11:53-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_airbnb_7975743",
       "employer_name": "Airbnb",
@@ -438,116 +448,6 @@
       "location": "Dublin",
       "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8395701",
       "posted_at": "2026-12-07T17:50:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5503602008",
-      "employer_name": "Anthropic",
-      "job_title": "Research Engineer, Visual Safety",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008",
-      "posted_at": "2026-12-07T17:43:11-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8456952",
-      "employer_name": "Twilio",
-      "job_title": "Staff, Software Engineer (L4)",
-      "location": "Remote - Canada",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8456952",
-      "posted_at": "2026-12-07T17:41:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8443786",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L2)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
-      "posted_at": "2026-12-07T17:39:50-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8443790",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L3)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443790",
-      "posted_at": "2026-12-07T17:38:10-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8443792",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L3)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
-      "posted_at": "2026-12-07T17:35:40-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8405803",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer 3",
-      "location": "Remote - US",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
-      "posted_at": "2026-12-07T17:27:54-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8405831",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer 4",
-      "location": "Remote - US",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405831",
-      "posted_at": "2026-12-07T17:27:14-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_7993959",
-      "employer_name": "Twilio",
-      "job_title": "Senior / Staff Applied Research Software Engineer - Emerging Tech",
-      "location": "Remote - US",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/7993959",
-      "posted_at": "2026-12-07T17:25:20-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8240487",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer 2",
-      "location": "Remote - US",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8240487",
-      "posted_at": "2026-12-07T17:19:43-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8029674002",
-      "employer_name": "Databricks",
-      "job_title": "Staff Software Engineer - Backend",
-      "location": "Amsterdam, Netherlands",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002",
-      "posted_at": "2026-12-07T17:08:05-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8029671002",
-      "employer_name": "Databricks",
-      "job_title": "Senior Software Engineer - Backend",
-      "location": "Amsterdam, Netherlands",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002",
-      "posted_at": "2026-12-07T17:06:24-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
