@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-08T04:50:22.065422+00:00",
+  "generated_at": "2026-12-08T06:22:36.973254+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_twilio_8258593",
+      "employer_name": "Twilio",
+      "job_title": "Staff Machine Learning Engineer (L4)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+      "posted_at": "2026-12-08T01:22:17-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8258597",
+      "employer_name": "Twilio",
+      "job_title": "Principal, Machine Learning Engineer (L5)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258597",
+      "posted_at": "2026-12-08T01:18:40-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8092651",
+      "employer_name": "Coinbase",
+      "job_title": "Senior Software Engineer, Backend (Consumer - Growth Foundations)",
+      "location": "Remote - Canada",
+      "apply_link": "https://www.coinbase.com/careers/positions/8092651?gh_jid=8092651",
+      "posted_at": "2026-12-08T00:32:04-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_databricks_8967979002",
       "employer_name": "Databricks",
@@ -42,21 +72,21 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_airbnb_7826337",
-      "employer_name": "Airbnb",
-      "job_title": "Machine Learning Engineer, Assistance Engineering",
-      "location": "Remote-USA",
-      "apply_link": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
-      "posted_at": "2026-12-07T21:20:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
       "job_id": "greenhouse_airbnb_7716341",
       "employer_name": "Airbnb",
       "job_title": "Machine Learning Engineer, Assistance Engineering",
       "location": "China",
       "apply_link": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
+      "posted_at": "2026-12-07T21:20:27-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7826337",
+      "employer_name": "Airbnb",
+      "job_title": "Machine Learning Engineer, Assistance Engineering",
+      "location": "Remote-USA",
+      "apply_link": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
       "posted_at": "2026-12-07T21:20:27-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
@@ -428,26 +458,6 @@
       "location": "Remote - USA",
       "apply_link": "https://www.coinbase.com/careers/positions/7991691?gh_jid=7991691",
       "posted_at": "2026-12-07T19:46:46-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_block_5427880008",
-      "employer_name": "Block",
-      "job_title": "Software Engineer, Program Engineering",
-      "location": "Bay Area, CA, United States of America",
-      "apply_link": "http://block.xyz/careers/jobs/5427880008?gh_jid=5427880008",
-      "posted_at": "2026-12-07T18:46:43-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8395701",
-      "employer_name": "MongoDB",
-      "job_title": "Senior Software Engineer",
-      "location": "Dublin",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8395701",
-      "posted_at": "2026-12-07T17:50:19-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
