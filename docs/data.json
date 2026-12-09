@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:19:58.246267+00:00",
+  "generated_at": "2026-12-09T04:01:17.548870+00:00",
   "jobs": [
     {
       "job_id": "greenhouse_waymo_8435392",
@@ -88,26 +88,6 @@
       "location": "Maryland; Virginia; Washington, D.C.",
       "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
       "posted_at": "2026-12-08T17:07:35-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_scaleai_4665557005",
-      "employer_name": "Scale AI",
-      "job_title": "Infrastructure Software Engineer, Enterprise GenAI",
-      "location": "San Francisco, CA; New York, NY",
-      "apply_link": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005",
-      "posted_at": "2026-12-08T16:28:42-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_7716341",
-      "employer_name": "Airbnb",
-      "job_title": "Machine Learning Engineer, Assistance Engineering",
-      "location": "China",
-      "apply_link": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
-      "posted_at": "2026-12-08T16:24:20-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     }
