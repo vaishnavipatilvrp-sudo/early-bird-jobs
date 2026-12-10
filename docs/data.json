@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-10T05:27:43.338533+00:00",
+  "generated_at": "2026-12-10T07:23:30.968943+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_lyft_8979067002",
+      "employer_name": "Lyft",
+      "job_title": "Senior Software Engineer, Rider",
+      "location": "San Francisco, CA",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
+      "posted_at": "2026-12-10T01:22:13-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5506988008",
+      "employer_name": "Anthropic",
+      "job_title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+      "location": "San Francisco, CA | New York City, NY",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008",
+      "posted_at": "2026-12-10T00:55:01-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_waymo_7460470",
       "employer_name": "Waymo",
@@ -59,26 +79,6 @@
       "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5422684008",
       "posted_at": "2026-12-09T21:30:12-05:00",
       "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8294468",
-      "employer_name": "DoorDash",
-      "job_title": "Staff Applied Scientist, Experimentation and Causal Inference",
-      "location": "California, CA; San Francisco, CA; Seattle, WA; New York,NY",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
-      "posted_at": "2026-12-09T19:14:46-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_8443759",
-      "employer_name": "Stripe",
-      "job_title": "Staff Data Scientist, MaaS Risk",
-      "location": "N/A",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=8443759",
-      "posted_at": "2026-12-09T18:50:08-05:00",
-      "category": "Data Scientist",
       "source": "greenhouse"
     }
   ]
