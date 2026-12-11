@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-11T07:26:35.863346+00:00",
+  "generated_at": "2026-12-11T09:36:16.108863+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_anthropic_5508560008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, Multi-Agent Systems",
+      "location": "London, UK",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008",
+      "posted_at": "2026-12-11T04:21:49-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7998356",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Staff Data Engineer - Data Stewardship",
+      "location": "United States",
+      "apply_link": "https://careers.airbnb.com/positions/7998356?gh_jid=7998356",
+      "posted_at": "2026-12-11T02:50:43-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_pinterest_5691478",
+      "employer_name": "Pinterest",
+      "job_title": "Sr. Machine Learning Engineer, Growth Science ",
+      "location": "Toronto, ON, CA",
+      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=5691478",
+      "posted_at": "2026-12-11T02:39:28-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_stripe_8364868",
       "employer_name": "Stripe",
