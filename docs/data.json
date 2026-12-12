@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:04:43.044338+00:00",
+  "generated_at": "2026-12-12T07:22:42.559373+00:00",
   "jobs": [
     {
       "job_id": "greenhouse_doordashusa_8207877",
@@ -9,46 +9,6 @@
       "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8207877",
       "posted_at": "2026-12-11T21:02:33-05:00",
       "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_7396679",
-      "employer_name": "Stripe",
-      "job_title": "Software Engineer, Secrets Infrastructure",
-      "location": "na",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=7396679",
-      "posted_at": "2026-12-11T19:02:32-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8493168002",
-      "employer_name": "Databricks",
-      "job_title": "Sr. IT Site Reliability Software Engineer",
-      "location": "Costa Rica",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493168002",
-      "posted_at": "2026-12-11T17:49:43-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5390774008",
-      "employer_name": "Anthropic",
-      "job_title": "Manager, Applied AI Engineer Specialists",
-      "location": "London, UK",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008",
-      "posted_at": "2026-12-11T16:12:20-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8982327002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Causal Inference - Offerings",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002",
-      "posted_at": "2026-12-11T16:08:08-05:00",
-      "category": "Data Scientist",
       "source": "greenhouse"
     }
   ]
