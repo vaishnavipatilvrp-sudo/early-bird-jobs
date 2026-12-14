@@ -1,4 +1,35 @@
 {
-  "generated_at": "2026-12-14T01:38:24.285020+00:00",
-  "jobs": []
+  "generated_at": "2026-12-14T05:25:45.622727+00:00",
+  "jobs": [
+    {
+      "job_id": "greenhouse_cloudflare_8155495",
+      "employer_name": "Cloudflare (bonus, not on your original list)",
+      "job_title": "Principal Software Engineer, Enterprise Integrations",
+      "location": "Hybrid",
+      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8155495?gh_jid=8155495",
+      "posted_at": "2026-12-13T23:33:19-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8878949002",
+      "employer_name": "Databricks",
+      "job_title": "Evergreen - AI Engineer, AI FDE",
+      "location": "Mumbai, India",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+      "posted_at": "2026-12-13T22:29:27-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8878948002",
+      "employer_name": "Databricks",
+      "job_title": "Evergreen - AI Engineer, AI FDE",
+      "location": "Bengaluru, India",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+      "posted_at": "2026-12-13T22:28:53-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    }
+  ]
 }
