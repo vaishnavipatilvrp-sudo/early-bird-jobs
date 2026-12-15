@@ -1,4 +1,545 @@
 {
-  "generated_at": "2026-12-15T14:35:49.399948+00:00",
-  "jobs": []
+  "generated_at": "2026-12-15T21:30:02.004374+00:00",
+  "jobs": [
+    {
+      "job_id": "ashby_openai_f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "employer_name": "OpenAI",
+      "job_title": "Software Engineer, Youth Well-Being",
+      "location": "San Francisco",
+      "apply_link": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "posted_at": "2026-12-15T18:45:24.689+00:00",
+      "category": "Software Engineer",
+      "source": "ashby"
+    },
+    {
+      "job_id": "greenhouse_instacart_8487902",
+      "employer_name": "Instacart",
+      "job_title": "Machine Learning Engineer, PhD Intern",
+      "location": "United States - Remote",
+      "apply_link": "https://instacart.careers/job/?gh_jid=8487902",
+      "posted_at": "2026-12-15T16:28:46-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_instacart_8487972",
+      "employer_name": "Instacart",
+      "job_title": "Machine Learning PhD Intern, Economics",
+      "location": "United States - Remote",
+      "apply_link": "https://instacart.careers/job/?gh_jid=8487972",
+      "posted_at": "2026-12-15T16:28:15-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8410762002",
+      "employer_name": "Databricks",
+      "job_title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
+      "posted_at": "2026-12-15T16:04:40-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8383896",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 2, Atlas Growth Partner Integrations",
+      "location": "New York City",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+      "posted_at": "2026-12-15T15:49:31-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_pinterest_8238679",
+      "employer_name": "Pinterest",
+      "job_title": "Staff Machine Learning Engineer, Ads Bidding & Pacing",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
+      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8238679",
+      "posted_at": "2026-12-15T15:16:30-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_scaleai_4764342005",
+      "employer_name": "Scale AI",
+      "job_title": "Senior Full-Stack Software Engineer (Defense), GPS",
+      "location": "Doha, Qatar ",
+      "apply_link": "https://job-boards.greenhouse.io/scaleai/jobs/4764342005",
+      "posted_at": "2026-12-15T14:41:52-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5310731008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, Capacity Engineering",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008",
+      "posted_at": "2026-12-15T14:37:17-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_pinterest_8268923",
+      "employer_name": "Pinterest",
+      "job_title": "Staff Machine Learning Engineer, Content Understanding ",
+      "location": "San Francisco, CA, US; Remote, US",
+      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923",
+      "posted_at": "2026-12-15T14:05:09-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7975743",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Machine Learning Engineer, Assistance Engineering",
+      "location": "China",
+      "apply_link": "https://careers.airbnb.com/positions/7975743?gh_jid=7975743",
+      "posted_at": "2026-12-15T13:44:47-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8065789",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Machine Learning Engineer, Query Intelligence ",
+      "location": "United States",
+      "apply_link": "https://careers.airbnb.com/positions/8065789?gh_jid=8065789",
+      "posted_at": "2026-12-15T13:30:22-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8197715",
+      "employer_name": "Airbnb",
+      "job_title": "Staff Software Engineer, Data Warehouse",
+      "location": "USA",
+      "apply_link": "https://careers.airbnb.com/positions/8197715?gh_jid=8197715",
+      "posted_at": "2026-12-15T13:05:55-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5485151008",
+      "employer_name": "Block",
+      "job_title": "Sales Compensation Systems & Data Engineer",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5485151008?gh_jid=5485151008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5424561008",
+      "employer_name": "Block",
+      "job_title": "Senior Analytics Engineer, AI & DX Analytics",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5424561008?gh_jid=5424561008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5434325008",
+      "employer_name": "Block",
+      "job_title": "Senior Analytics Engineer, AI & DX Analytics",
+      "location": "New York, NY, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5442647008",
+      "employer_name": "Block",
+      "job_title": "Senior Data Engineer, Product",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5442647008?gh_jid=5442647008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5025529008",
+      "employer_name": "Block",
+      "job_title": "Senior Data Scientist, First Line Risk",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5025529008?gh_jid=5025529008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5498132008",
+      "employer_name": "Block",
+      "job_title": "Senior iOS Software Engineer, Banking",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5431394008",
+      "employer_name": "Block",
+      "job_title": "Senior iOS Software Engineer, Banking",
+      "location": "Seattle, WA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5431394008?gh_jid=5431394008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5498131008",
+      "employer_name": "Block",
+      "job_title": "Senior iOS Software Engineer, Banking",
+      "location": "New York, NY, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5481625008",
+      "employer_name": "Block",
+      "job_title": "Senior Machine Learning Engineer, Platform",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5481625008?gh_jid=5481625008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5394441008",
+      "employer_name": "Block",
+      "job_title": "Senior ML/AI Modeler, Risk Automation Machine Learning",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5394441008?gh_jid=5394441008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5478819008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer - Data Enablement",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5478819008?gh_jid=5478819008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5461961008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Developer Experience",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5461961008?gh_jid=5461961008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5453094008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Developer Platform",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5453094008?gh_jid=5453094008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5453088008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer \u2014 Employee Experience Engineering (EXE)",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5453088008?gh_jid=5453088008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5438117008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Product Platform",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5438117008?gh_jid=5438117008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5440325008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Product Platform",
+      "location": "New York, NY, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5505294008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5505298008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Melbourne, Australia",
+      "apply_link": "http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5505322008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5505326008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Melbourne, Australia",
+      "apply_link": "http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5509010008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Seattle, WA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5509033008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Seattle, WA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_4901418008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Finance Applications",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5369947008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Financial Platform - Issuing",
+      "location": "Melbourne, Australia",
+      "apply_link": "http://block.xyz/careers/jobs/5369947008?gh_jid=5369947008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5426213008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Payment Interfaces",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5426213008?gh_jid=5426213008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5418586008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Privacy Engineering",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5418586008?gh_jid=5418586008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5427880008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Program Engineering",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5427880008?gh_jid=5427880008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5477220008",
+      "employer_name": "Block",
+      "job_title": "Staff Credit Policy Analyst, Data Scientist (Square Financial Services)",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5477220008?gh_jid=5477220008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5473605008",
+      "employer_name": "Block",
+      "job_title": "Staff Data Engineer, Advanced Insights & Modeling",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5473605008?gh_jid=5473605008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5499406008",
+      "employer_name": "Block",
+      "job_title": "Staff Data Scientist, Risk and Support",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5499406008?gh_jid=5499406008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5423630008",
+      "employer_name": "Block",
+      "job_title": "Staff iOS Software Engineer, Product Platform",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5423630008?gh_jid=5423630008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5480446008",
+      "employer_name": "Block",
+      "job_title": "Staff Machine Learning Modeler, Afterpay Credit (ANZ)",
+      "location": "Melbourne, Australia",
+      "apply_link": "http://block.xyz/careers/jobs/5480446008?gh_jid=5480446008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5196194008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Cards",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5196196008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Cards",
+      "location": "Toronto, Ontario, Canada",
+      "apply_link": "http://block.xyz/careers/jobs/5196196008?gh_jid=5196196008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5207148008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Cards",
+      "location": "New York, NY, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5207148008?gh_jid=5207148008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5421096008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Financial Platform - Issuing",
+      "location": "Seattle, WA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5421096008?gh_jid=5421096008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5414624008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Financial Platform - Issuing",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5414624008?gh_jid=5414624008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5414628008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Financial Platform - Issuing",
+      "location": "Melbourne, Australia",
+      "apply_link": "http://block.xyz/careers/jobs/5414628008?gh_jid=5414628008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5372210008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Payments Acquiring",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5372210008?gh_jid=5372210008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5447957008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Payments Acquiring",
+      "location": "Seattle, WA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5447957008?gh_jid=5447957008",
+      "posted_at": "2026-12-15T12:07:02-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8407159",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Staff Data Scientist - Community Engagement (Inference)",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159",
+      "posted_at": "2026-12-15T12:03:38-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_pinterest_8430980",
+      "employer_name": "Pinterest",
+      "job_title": "Sr. Software Engineer ",
+      "location": "Dublin, IE",
+      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8430980",
+      "posted_at": "2026-12-15T11:17:06-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    }
+  ]
 }
