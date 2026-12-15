@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-15T07:25:03.385827+00:00",
+  "generated_at": "2026-12-15T11:49:13.139918+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_coinbase_8349028",
+      "employer_name": "Coinbase",
+      "job_title": "Senior Software Engineer, Native Mobile - International",
+      "location": "Remote - Singapore",
+      "apply_link": "https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028",
+      "posted_at": "2026-12-15T02:36:44-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_stripe_8328664",
+      "employer_name": "Stripe",
+      "job_title": "PhD Machine Learning Engineer, Intern",
+      "location": "Toronto",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "posted_at": "2026-12-15T02:26:17-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_stripe_8333122",
       "employer_name": "Stripe",
@@ -9,66 +29,6 @@
       "apply_link": "https://stripe.com/jobs/search?gh_jid=8333122",
       "posted_at": "2026-12-15T02:23:25-05:00",
       "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "ashby_openai_e9551d67-d247-483f-8e5b-1d6002ce9f3a",
-      "employer_name": "OpenAI",
-      "job_title": "Data Engineer, Capacity Analysis & Tooling",
-      "location": "San Francisco",
-      "apply_link": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
-      "posted_at": "2026-12-15T02:09:26.891+00:00",
-      "category": "Data Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "ashby_openai_b3b0d1b8-80f3-41af-89f5-f5dbac039411",
-      "employer_name": "OpenAI",
-      "job_title": "Software Engineer, API SDK",
-      "location": "San Francisco",
-      "apply_link": "https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411",
-      "posted_at": "2026-12-15T01:44:29.316+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5510980008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Developer Experience",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
-      "posted_at": "2026-12-15T00:39:44-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8168315",
-      "employer_name": "Coinbase",
-      "job_title": "Software Engineer Intern",
-      "location": "Hybrid - San Francisco, CA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
-      "posted_at": "2026-12-14T23:52:55-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8569392002",
-      "employer_name": "Databricks",
-      "job_title": "Senior AI Engineer - FDE (Forward Deployed Engineer)",
-      "location": "Tokyo, Japan",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569392002",
-      "posted_at": "2026-12-14T23:35:17-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_7366208",
-      "employer_name": "Coinbase",
-      "job_title": "Senior Staff Software Engineer - Blockchain Platform",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/7366208?gh_jid=7366208",
-      "posted_at": "2026-12-14T21:17:00-05:00",
-      "category": "Software Engineer",
       "source": "greenhouse"
     }
   ]
