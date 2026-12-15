@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-15T04:34:43.772579+00:00",
+  "generated_at": "2026-12-15T07:25:03.385827+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_stripe_8333122",
+      "employer_name": "Stripe",
+      "job_title": "Master's Machine Learning Engineer, Intern",
+      "location": "Toronto",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=8333122",
+      "posted_at": "2026-12-15T02:23:25-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "ashby_openai_e9551d67-d247-483f-8e5b-1d6002ce9f3a",
       "employer_name": "OpenAI",
@@ -22,24 +32,34 @@
       "source": "ashby"
     },
     {
-      "job_id": "lever_palantir_ed33f634-71ca-47d4-89c0-9bb1eaea1878",
-      "employer_name": "Palantir",
-      "job_title": "Full Stack Software Engineer - Sovereign AI Platform",
-      "location": "London, United Kingdom",
-      "apply_link": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878",
-      "posted_at": "2026-12-15T00:03:40.948000+00:00",
+      "job_id": "greenhouse_anthropic_5510980008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, Developer Experience",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
+      "posted_at": "2026-12-15T00:39:44-05:00",
       "category": "Software Engineer",
-      "source": "lever"
+      "source": "greenhouse"
     },
     {
-      "job_id": "lever_palantir_8ed92b23-7e85-4659-84fb-87229d35632c",
-      "employer_name": "Palantir",
-      "job_title": "Full Stack Software Engineer - Sovereign AI Platform",
-      "location": "New York, NY",
-      "apply_link": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
-      "posted_at": "2026-12-14T23:59:45.134000+00:00",
+      "job_id": "greenhouse_coinbase_8168315",
+      "employer_name": "Coinbase",
+      "job_title": "Software Engineer Intern",
+      "location": "Hybrid - San Francisco, CA",
+      "apply_link": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
+      "posted_at": "2026-12-14T23:52:55-05:00",
       "category": "Software Engineer",
-      "source": "lever"
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8569392002",
+      "employer_name": "Databricks",
+      "job_title": "Senior AI Engineer - FDE (Forward Deployed Engineer)",
+      "location": "Tokyo, Japan",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569392002",
+      "posted_at": "2026-12-14T23:35:17-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_coinbase_7366208",
