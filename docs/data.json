@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:04:21.069767+00:00",
+  "generated_at": "2026-12-16T22:30:16.852668+00:00",
   "jobs": [
     {
       "job_id": "lever_palantir_a20e5085-3a36-497e-bf09-11de7f3cb87e",
@@ -20,6 +20,26 @@
       "posted_at": "2026-12-16T17:30:49.879+00:00",
       "category": "Software Engineer",
       "source": "ashby"
+    },
+    {
+      "job_id": "greenhouse_airbnb_6757302",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Staff Machine Learning Engineer, Data & Eval",
+      "location": "United States",
+      "apply_link": "https://careers.airbnb.com/positions/6757302?gh_jid=6757302",
+      "posted_at": "2026-12-16T17:29:06-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5442647008",
+      "employer_name": "Block",
+      "job_title": "Senior Data Engineer, Product",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5442647008?gh_jid=5442647008",
+      "posted_at": "2026-12-16T17:16:52-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_block_5418586008",
