@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-16T07:16:28.647828+00:00",
+  "generated_at": "2026-12-16T08:53:48.067826+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_airbnb_7975743",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Machine Learning Engineer, Assistance Engineering",
+      "location": "Beijing, China",
+      "apply_link": "https://careers.airbnb.com/positions/7975743?gh_jid=7975743",
+      "posted_at": "2026-12-16T03:34:15-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7716341",
+      "employer_name": "Airbnb",
+      "job_title": "Machine Learning Engineer, Assistance Engineering",
+      "location": "Beijing, China",
+      "apply_link": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
+      "posted_at": "2026-12-16T03:33:34-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_cloudflare_8195746",
       "employer_name": "Cloudflare (bonus, not on your original list)",
@@ -39,66 +59,6 @@
       "apply_link": "https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342",
       "posted_at": "2026-12-16T00:02:03-05:00",
       "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8366842",
-      "employer_name": "Coinbase",
-      "job_title": "Staff Software Engineer, AI Developer Productivity",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
-      "posted_at": "2026-12-15T21:32:20-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8180833",
-      "employer_name": "Coinbase",
-      "job_title": "Senior Market Data Engineer",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
-      "posted_at": "2026-12-15T21:32:04-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8144836",
-      "employer_name": "Coinbase",
-      "job_title": "Staff Data Engineer, Market Data",
-      "location": "Remote - USA",
-      "apply_link": "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
-      "posted_at": "2026-12-15T21:32:00-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8984329002",
-      "employer_name": "Databricks",
-      "job_title": "Product Marketing Manager, Machine Learning",
-      "location": "West Coast - United States",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002",
-      "posted_at": "2026-12-15T20:32:49-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8967979002",
-      "employer_name": "Databricks",
-      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
-      "location": "United States",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2026-12-15T20:24:26-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8931449002",
-      "employer_name": "Databricks",
-      "job_title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
-      "location": "Maryland; Virginia; Washington, D.C.",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
-      "posted_at": "2026-12-15T20:17:10-05:00",
-      "category": "ML / AI Engineer",
       "source": "greenhouse"
     }
   ]
