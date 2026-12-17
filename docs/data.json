@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:30:16.852668+00:00",
+  "generated_at": "2026-12-17T00:46:07.275488+00:00",
   "jobs": [
     {
       "job_id": "lever_palantir_a20e5085-3a36-497e-bf09-11de7f3cb87e",
@@ -12,14 +12,94 @@
       "source": "lever"
     },
     {
-      "job_id": "ashby_openai_46703db4-6023-4ac6-93a8-22dc95009945",
-      "employer_name": "OpenAI",
-      "job_title": "Software Engineer, Integrity Foundations - London",
-      "location": "London, UK",
-      "apply_link": "https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945",
-      "posted_at": "2026-12-16T17:30:49.879+00:00",
+      "job_id": "greenhouse_airbnb_8325753",
+      "employer_name": "Airbnb",
+      "job_title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
+      "location": "San Francisco Bay Area, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
+      "posted_at": "2026-12-16T19:31:39-05:00",
       "category": "Software Engineer",
-      "source": "ashby"
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_figma_6138981004",
+      "employer_name": "Figma (bonus, not on your original list)",
+      "job_title": "Manager, Software Engineering - AI Platform",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "apply_link": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004",
+      "posted_at": "2026-12-16T19:28:26-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8314303",
+      "employer_name": "Coinbase",
+      "job_title": "Staff Software Engineer, Native Mobile (iOS/Android)",
+      "location": "Remote - USA",
+      "apply_link": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303",
+      "posted_at": "2026-12-16T18:45:51-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7858738",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Staff Machine Learning Engineer, Post Training",
+      "location": "Remote - USA",
+      "apply_link": "https://careers.airbnb.com/positions/7858738?gh_jid=7858738",
+      "posted_at": "2026-12-16T18:34:41-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8263303",
+      "employer_name": "Airbnb",
+      "job_title": "Software Engineer, Tech Foundations",
+      "location": "Brazil",
+      "apply_link": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
+      "posted_at": "2026-12-16T17:48:54-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_pinterest_8386360",
+      "employer_name": "Pinterest",
+      "job_title": "Principal Machine Learning Engineer, Ads Quality",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US",
+      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
+      "posted_at": "2026-12-16T17:46:32-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8325603",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Software Engineer, Experimentation Interfaces",
+      "location": "Brazil",
+      "apply_link": "https://careers.airbnb.com/positions/8325603?gh_jid=8325603",
+      "posted_at": "2026-12-16T17:40:14-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8396149",
+      "employer_name": "Twilio",
+      "job_title": "Sr Architect, Machine Learning \u2013 Identity, Fraud & Risk",
+      "location": "Remote - US",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8396149",
+      "posted_at": "2026-12-16T17:39:54-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8496968",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Software Engineer, Dev Tools",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
+      "posted_at": "2026-12-16T17:31:09-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_airbnb_6757302",
@@ -72,16 +152,6 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_airbnb_8325753",
-      "employer_name": "Airbnb",
-      "job_title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
-      "location": "San Francisco Bay Area, CA",
-      "apply_link": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
-      "posted_at": "2026-12-16T16:08:28-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
       "job_id": "greenhouse_lyft_8986952002",
       "employer_name": "Lyft",
       "job_title": "Data Scientist, Algorithms - Integrity & Identity",
@@ -109,36 +179,6 @@
       "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002",
       "posted_at": "2026-12-16T13:52:18-05:00",
       "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_4610158008",
-      "employer_name": "Anthropic",
-      "job_title": "[Expression of Interest] Research Engineer / Scientist, Alignment - London",
-      "location": "London, UK",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/4610158008",
-      "posted_at": "2026-12-16T13:38:58-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_waymo_8495382",
-      "employer_name": "Waymo",
-      "job_title": "Staff Machine Learning Engineer, Special Vehicle Compliance",
-      "location": "Mountain View, CA, USA",
-      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8495382",
-      "posted_at": "2026-12-16T13:35:15-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8635182002",
-      "employer_name": "Databricks",
-      "job_title": "Sr. Staff Software Engineer, Agentic Applications",
-      "location": "Mountain View, California",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
-      "posted_at": "2026-12-16T13:20:53-05:00",
-      "category": "Software Engineer",
       "source": "greenhouse"
     }
   ]
