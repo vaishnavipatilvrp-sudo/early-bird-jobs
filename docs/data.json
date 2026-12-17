@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:30:43.387739+00:00",
+  "generated_at": "2026-12-17T22:41:11.396229+00:00",
   "jobs": [
     {
       "job_id": "ashby_openai_3403e819-6b6b-4127-abf2-027d28dcee23",
@@ -12,14 +12,94 @@
       "source": "ashby"
     },
     {
-      "job_id": "lever_palantir_3fad64c5-8560-483b-a73e-c34dec2fda7b",
-      "employer_name": "Palantir",
-      "job_title": "Software Engineer - Connectivity Platform and Product",
-      "location": "New York, NY",
-      "apply_link": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
-      "posted_at": "2026-12-17T14:31:53.277000+00:00",
+      "job_id": "greenhouse_stripe_6567104",
+      "employer_name": "Stripe",
+      "job_title": "Full Stack Engineer, Developer & End User Experience Platform",
+      "location": "N/A",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=6567104",
+      "posted_at": "2026-12-17T17:38:22-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_stripe_7292520",
+      "employer_name": "Stripe",
+      "job_title": "Backend Engineer, Developer & End-user Experience Platform",
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=7292520",
+      "posted_at": "2026-12-17T17:37:52-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8495674",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Fullstack Software Engineer",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674",
+      "posted_at": "2026-12-17T17:23:01-05:00",
       "category": "Software Engineer",
-      "source": "lever"
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8024316",
+      "employer_name": "Airbnb",
+      "job_title": "Staff Machine Learning Engineer, Assistance Engineering",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8024316?gh_jid=8024316",
+      "posted_at": "2026-12-17T16:55:16-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_stripe_7476555",
+      "employer_name": "Stripe",
+      "job_title": "Backend Engineer, Developer & End-user Experience Platform",
+      "location": "SEA, SF, NY, Toronto",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=7476555",
+      "posted_at": "2026-12-17T16:53:26-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8407159",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Staff Data Scientist - Community Engagement (Inference)",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159",
+      "posted_at": "2026-12-17T16:32:23-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_lyft_8989165002",
+      "employer_name": "Lyft",
+      "job_title": "Staff Data Scientist, Rider Experience",
+      "location": "New York, NY",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
+      "posted_at": "2026-12-17T15:07:39-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_lyft_8988738002",
+      "employer_name": "Lyft",
+      "job_title": "Staff Data Scientist, Rider Experience",
+      "location": "San Francisco, CA",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
+      "posted_at": "2026-12-17T15:07:37-05:00",
+      "category": "Data Scientist",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7955579",
+      "employer_name": "Airbnb",
+      "job_title": "Principal Machine Learning Engineer- LLM Fine-tuning and Optimization ",
+      "location": "United States",
+      "apply_link": "https://careers.airbnb.com/positions/7955579?gh_jid=7955579",
+      "posted_at": "2026-12-17T14:55:48-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_databricks_8857994002",
@@ -39,36 +119,6 @@
       "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
       "posted_at": "2026-12-17T14:09:23-05:00",
       "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_6567104",
-      "employer_name": "Stripe",
-      "job_title": "Full Stack Engineer, Developer & End User Experience Platform",
-      "location": "N/A",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=6567104",
-      "posted_at": "2026-12-17T12:58:18-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_7292520",
-      "employer_name": "Stripe",
-      "job_title": "Backend Engineer, Developer & End-user Experience Platform",
-      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=7292520",
-      "posted_at": "2026-12-17T12:55:34-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_7476555",
-      "employer_name": "Stripe",
-      "job_title": "Backend Engineer, Developer & End-user Experience Platform",
-      "location": "SEA, SF, NY, Toronto",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=7476555",
-      "posted_at": "2026-12-17T12:54:26-05:00",
-      "category": "Other",
       "source": "greenhouse"
     },
     {
@@ -109,146 +159,6 @@
       "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=5572858",
       "posted_at": "2026-12-17T11:44:28-05:00",
       "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8301515",
-      "employer_name": "Airbnb",
-      "job_title": "Senior Data Scientist, People Analytics & Research",
-      "location": "San Francisco, California",
-      "apply_link": "https://careers.airbnb.com/positions/8301515?gh_jid=8301515",
-      "posted_at": "2026-12-17T10:48:40-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_5132899",
-      "employer_name": "Pinterest",
-      "job_title": "Software Engineer II, Backend",
-      "location": "Toronto, ON, CA",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=5132899",
-      "posted_at": "2026-12-17T10:48:11-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_7662244",
-      "employer_name": "Airbnb",
-      "job_title": "Senior Data Scientist, Guest & Host",
-      "location": "San Francisco, CA",
-      "apply_link": "https://careers.airbnb.com/positions/7662244?gh_jid=7662244",
-      "posted_at": "2026-12-17T10:47:29-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8108771",
-      "employer_name": "Twilio",
-      "job_title": "Software Engineer (DevOps Observability)",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
-      "posted_at": "2026-12-17T10:30:22-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8240288",
-      "employer_name": "Twilio",
-      "job_title": "Staff Software Engineer (L4)",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
-      "posted_at": "2026-12-17T10:30:07-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258593",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer (L4)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "posted_at": "2026-12-17T10:29:46-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258589",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
-      "posted_at": "2026-12-17T10:29:39-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258587",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer (L3)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "posted_at": "2026-12-17T10:29:32-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258581",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
-      "posted_at": "2026-12-17T10:29:18-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8443792",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L3)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
-      "posted_at": "2026-12-17T10:26:18-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8443790",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L3)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443790",
-      "posted_at": "2026-12-17T10:26:11-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8443786",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L2)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
-      "posted_at": "2026-12-17T10:25:30-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8456952",
-      "employer_name": "Twilio",
-      "job_title": "Staff, Software Engineer (L4)",
-      "location": "Remote - Canada",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8456952",
-      "posted_at": "2026-12-17T10:24:22-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8393933",
-      "employer_name": "Twilio",
-      "job_title": "Staff Data Engineer",
-      "location": "Remote - Ireland",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-      "posted_at": "2026-12-17T10:24:18-05:00",
-      "category": "Data Engineer",
       "source": "greenhouse"
     }
   ]
