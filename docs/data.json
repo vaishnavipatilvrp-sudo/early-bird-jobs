@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:15:11.602590+00:00",
+  "generated_at": "2026-12-18T07:58:43.413623+00:00",
   "jobs": [
     {
       "job_id": "ashby_cohere_35d85b09-5ba2-4855-87b0-eb195e2b6f91",
@@ -32,36 +32,6 @@
       "source": "ashby"
     },
     {
-      "job_id": "ashby_openai_ee38846e-d933-4711-a406-892c3872833e",
-      "employer_name": "OpenAI",
-      "job_title": "Principal Full Stack Software Engineer, ChatSRE",
-      "location": "Mountain View",
-      "apply_link": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
-      "posted_at": "2026-12-18T00:27:09.590+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "ashby_openai_e9a498f6-957c-4a46-921f-da7353baeef1",
-      "employer_name": "OpenAI",
-      "job_title": "Principal Applied AI Engineer, ChatSRE",
-      "location": "Mountain View",
-      "apply_link": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
-      "posted_at": "2026-12-18T00:26:54.446+00:00",
-      "category": "ML / AI Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "ashby_openai_bf959f6d-6542-45ca-9aee-44d51832b37a",
-      "employer_name": "OpenAI",
-      "job_title": "Principal Software Engineer, ChatSRE",
-      "location": "Mountain View",
-      "apply_link": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
-      "posted_at": "2026-12-18T00:26:11.821+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
       "job_id": "greenhouse_databricks_8967979002",
       "employer_name": "Databricks",
       "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
@@ -69,76 +39,6 @@
       "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
       "posted_at": "2026-12-17T21:36:41-05:00",
       "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8694082002",
-      "employer_name": "Databricks",
-      "job_title": "Specialist Solutions Architect - Data Engineering & Warehousing",
-      "location": "United States",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002",
-      "posted_at": "2026-12-17T21:35:36-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8486016",
-      "employer_name": "MongoDB",
-      "job_title": "Senior Software Engineer, Atlas Clusters",
-      "location": "New York City; San Francisco",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
-      "posted_at": "2026-12-17T20:05:21-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8496968",
-      "employer_name": "Airbnb",
-      "job_title": "Senior Software Engineer, Dev Tools",
-      "location": "San Francisco, CA",
-      "apply_link": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
-      "posted_at": "2026-12-17T19:06:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_discord_8958889002",
-      "employer_name": "Discord (bonus, not on your original list)",
-      "job_title": "Senior Software Engineer, Enterprise Platform",
-      "location": "San Francisco Bay Area",
-      "apply_link": "https://job-boards.greenhouse.io/discord/jobs/8958889002",
-      "posted_at": "2026-12-17T18:01:56-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_7292520",
-      "employer_name": "Stripe",
-      "job_title": "Backend Engineer, Developer & End-user Experience Platform",
-      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=7292520",
-      "posted_at": "2026-12-17T17:44:12-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_6567104",
-      "employer_name": "Stripe",
-      "job_title": "Full Stack Engineer, Developer & End User Experience Platform",
-      "location": "N/A",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=6567104",
-      "posted_at": "2026-12-17T17:38:22-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8495674",
-      "employer_name": "Airbnb",
-      "job_title": "Senior Fullstack Software Engineer",
-      "location": "San Francisco, CA",
-      "apply_link": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674",
-      "posted_at": "2026-12-17T17:23:01-05:00",
-      "category": "Software Engineer",
       "source": "greenhouse"
     }
   ]
