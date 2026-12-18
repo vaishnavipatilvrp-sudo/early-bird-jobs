@@ -1,44 +1,14 @@
 {
-  "generated_at": "2026-12-18T07:58:43.413623+00:00",
+  "generated_at": "2026-12-18T12:06:07.862248+00:00",
   "jobs": [
     {
-      "job_id": "ashby_cohere_35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-      "employer_name": "Cohere",
-      "job_title": "Software Engineer, Product Infrastructure \u2014 Performance and Scalability",
-      "location": "Canada",
-      "apply_link": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-      "posted_at": "2026-12-18T02:22:52.632+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "ashby_cohere_c0643e5b-41e0-468d-bec9-62f93eae841c",
-      "employer_name": "Cohere",
-      "job_title": "Software Engineer, Product Infrastructure \u2014 Reliability & Observability",
-      "location": "Toronto",
-      "apply_link": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
-      "posted_at": "2026-12-18T02:19:10.407+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "ashby_cohere_4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-      "employer_name": "Cohere",
-      "job_title": "Software Engineer, Product Infrastructure \u2014 Cloud Platform",
-      "location": "Canada",
-      "apply_link": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-      "posted_at": "2026-12-18T02:17:27.822+00:00",
-      "category": "Software Engineer",
-      "source": "ashby"
-    },
-    {
-      "job_id": "greenhouse_databricks_8967979002",
-      "employer_name": "Databricks",
-      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
-      "location": "United States",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2026-12-17T21:36:41-05:00",
-      "category": "Data Engineer",
+      "job_id": "greenhouse_twilio_8258587",
+      "employer_name": "Twilio",
+      "job_title": "Machine Learning Engineer (L3)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+      "posted_at": "2026-12-18T06:02:08-05:00",
+      "category": "ML / AI Engineer",
       "source": "greenhouse"
     }
   ]
