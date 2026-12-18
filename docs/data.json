@@ -1,15 +1,105 @@
 {
-  "generated_at": "2026-12-17T23:22:18.425579+00:00",
+  "generated_at": "2026-12-18T04:15:11.602590+00:00",
   "jobs": [
     {
-      "job_id": "ashby_openai_3403e819-6b6b-4127-abf2-027d28dcee23",
-      "employer_name": "OpenAI",
-      "job_title": "Software Engineer, Distributed Systems Reliability",
-      "location": "Seattle",
-      "apply_link": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
-      "posted_at": "2026-12-17T19:19:29.060+00:00",
+      "job_id": "ashby_cohere_35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "employer_name": "Cohere",
+      "job_title": "Software Engineer, Product Infrastructure \u2014 Performance and Scalability",
+      "location": "Canada",
+      "apply_link": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "posted_at": "2026-12-18T02:22:52.632+00:00",
       "category": "Software Engineer",
       "source": "ashby"
+    },
+    {
+      "job_id": "ashby_cohere_c0643e5b-41e0-468d-bec9-62f93eae841c",
+      "employer_name": "Cohere",
+      "job_title": "Software Engineer, Product Infrastructure \u2014 Reliability & Observability",
+      "location": "Toronto",
+      "apply_link": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
+      "posted_at": "2026-12-18T02:19:10.407+00:00",
+      "category": "Software Engineer",
+      "source": "ashby"
+    },
+    {
+      "job_id": "ashby_cohere_4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "employer_name": "Cohere",
+      "job_title": "Software Engineer, Product Infrastructure \u2014 Cloud Platform",
+      "location": "Canada",
+      "apply_link": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "posted_at": "2026-12-18T02:17:27.822+00:00",
+      "category": "Software Engineer",
+      "source": "ashby"
+    },
+    {
+      "job_id": "ashby_openai_ee38846e-d933-4711-a406-892c3872833e",
+      "employer_name": "OpenAI",
+      "job_title": "Principal Full Stack Software Engineer, ChatSRE",
+      "location": "Mountain View",
+      "apply_link": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
+      "posted_at": "2026-12-18T00:27:09.590+00:00",
+      "category": "Software Engineer",
+      "source": "ashby"
+    },
+    {
+      "job_id": "ashby_openai_e9a498f6-957c-4a46-921f-da7353baeef1",
+      "employer_name": "OpenAI",
+      "job_title": "Principal Applied AI Engineer, ChatSRE",
+      "location": "Mountain View",
+      "apply_link": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+      "posted_at": "2026-12-18T00:26:54.446+00:00",
+      "category": "ML / AI Engineer",
+      "source": "ashby"
+    },
+    {
+      "job_id": "ashby_openai_bf959f6d-6542-45ca-9aee-44d51832b37a",
+      "employer_name": "OpenAI",
+      "job_title": "Principal Software Engineer, ChatSRE",
+      "location": "Mountain View",
+      "apply_link": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
+      "posted_at": "2026-12-18T00:26:11.821+00:00",
+      "category": "Software Engineer",
+      "source": "ashby"
+    },
+    {
+      "job_id": "greenhouse_databricks_8967979002",
+      "employer_name": "Databricks",
+      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-17T21:36:41-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8694082002",
+      "employer_name": "Databricks",
+      "job_title": "Specialist Solutions Architect - Data Engineering & Warehousing",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8694082002",
+      "posted_at": "2026-12-17T21:35:36-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8486016",
+      "employer_name": "MongoDB",
+      "job_title": "Senior Software Engineer, Atlas Clusters",
+      "location": "New York City; San Francisco",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
+      "posted_at": "2026-12-17T20:05:21-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8496968",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Software Engineer, Dev Tools",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
+      "posted_at": "2026-12-17T19:06:19-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
     },
     {
       "job_id": "greenhouse_discord_8958889002",
@@ -18,16 +108,6 @@
       "location": "San Francisco Bay Area",
       "apply_link": "https://job-boards.greenhouse.io/discord/jobs/8958889002",
       "posted_at": "2026-12-17T18:01:56-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_instacart_8499086",
-      "employer_name": "Instacart",
-      "job_title": "Senior Software Engineer - Core Retailer Experience ",
-      "location": "United States - Remote",
-      "apply_link": "https://instacart.careers/job/?gh_jid=8499086",
-      "posted_at": "2026-12-17T17:53:43-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -58,96 +138,6 @@
       "location": "San Francisco, CA",
       "apply_link": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674",
       "posted_at": "2026-12-17T17:23:01-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8024316",
-      "employer_name": "Airbnb",
-      "job_title": "Staff Machine Learning Engineer, Assistance Engineering",
-      "location": "San Francisco, CA",
-      "apply_link": "https://careers.airbnb.com/positions/8024316?gh_jid=8024316",
-      "posted_at": "2026-12-17T16:55:16-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_7476555",
-      "employer_name": "Stripe",
-      "job_title": "Backend Engineer, Developer & End-user Experience Platform",
-      "location": "SEA, SF, NY, Toronto",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=7476555",
-      "posted_at": "2026-12-17T16:53:26-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_8407159",
-      "employer_name": "Airbnb",
-      "job_title": "Senior Staff Data Scientist - Community Engagement (Inference)",
-      "location": "San Francisco, CA",
-      "apply_link": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159",
-      "posted_at": "2026-12-17T16:32:23-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8989165002",
-      "employer_name": "Lyft",
-      "job_title": "Staff Data Scientist, Rider Experience",
-      "location": "New York, NY",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
-      "posted_at": "2026-12-17T15:07:39-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8988738002",
-      "employer_name": "Lyft",
-      "job_title": "Staff Data Scientist, Rider Experience",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
-      "posted_at": "2026-12-17T15:07:37-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_airbnb_7955579",
-      "employer_name": "Airbnb",
-      "job_title": "Principal Machine Learning Engineer- LLM Fine-tuning and Optimization ",
-      "location": "United States",
-      "apply_link": "https://careers.airbnb.com/positions/7955579?gh_jid=7955579",
-      "posted_at": "2026-12-17T14:55:48-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_databricks_8857994002",
-      "employer_name": "Databricks",
-      "job_title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
-      "location": "Dubai, United Arab Emirates",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002",
-      "posted_at": "2026-12-17T14:26:02-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_waymo_8358262",
-      "employer_name": "Waymo",
-      "job_title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
-      "location": "Mountain View, California, United States",
-      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
-      "posted_at": "2026-12-17T14:09:23-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8247182",
-      "employer_name": "Twilio",
-      "job_title": "Software Engineer (L2) Messaging Channels Team ",
-      "location": "Remote - US",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
-      "posted_at": "2026-12-17T12:37:24-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
