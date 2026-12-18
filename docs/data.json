@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:39:53.711681+00:00",
+  "generated_at": "2026-12-18T23:23:19.288500+00:00",
   "jobs": [
     {
       "job_id": "ashby_openai_70042d81-4db6-4c5c-bdb2-76c133ee2917",
@@ -12,12 +12,22 @@
       "source": "ashby"
     },
     {
-      "job_id": "greenhouse_twilio_8443786",
-      "employer_name": "Twilio",
-      "job_title": "Software Development Engineer (L2)",
-      "location": "Remote - Colombia",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
-      "posted_at": "2026-12-18T17:38:57-05:00",
+      "job_id": "greenhouse_block_5515919008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Service Infrastructure \u2014 Compute & Observability",
+      "location": "New York, NY, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5515919008?gh_jid=5515919008",
+      "posted_at": "2026-12-18T17:52:42-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5515634008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Service Infrastructure \u2014 Compute & Observability",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5515634008?gh_jid=5515634008",
+      "posted_at": "2026-12-18T17:52:10-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -42,16 +52,6 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_block_5505322008",
-      "employer_name": "Block",
-      "job_title": "Software Engineer, Bank Rails",
-      "location": "Bay Area, CA, United States of America",
-      "apply_link": "http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008",
-      "posted_at": "2026-12-18T16:26:40-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
       "job_id": "greenhouse_block_5505326008",
       "employer_name": "Block",
       "job_title": "Software Engineer, Bank Rails",
@@ -62,12 +62,12 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_block_5505298008",
+      "job_id": "greenhouse_block_5505322008",
       "employer_name": "Block",
       "job_title": "Software Engineer, Bank Rails",
-      "location": "Melbourne, Australia",
-      "apply_link": "http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008",
-      "posted_at": "2026-12-18T16:26:36-05:00",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008",
+      "posted_at": "2026-12-18T16:26:40-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     },
@@ -87,6 +87,16 @@
       "job_title": "Software Engineer, Bank Rails",
       "location": "Seattle, WA, United States of America",
       "apply_link": "http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008",
+      "posted_at": "2026-12-18T16:26:36-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5505298008",
+      "employer_name": "Block",
+      "job_title": "Software Engineer, Bank Rails",
+      "location": "Melbourne, Australia",
+      "apply_link": "http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008",
       "posted_at": "2026-12-18T16:26:36-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
@@ -262,21 +272,21 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_block_5196194008",
-      "employer_name": "Block",
-      "job_title": "Staff Software Engineer, Cards",
-      "location": "Bay Area, CA, United States of America",
-      "apply_link": "http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008",
-      "posted_at": "2026-12-18T16:23:14-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
       "job_id": "greenhouse_block_5207148008",
       "employer_name": "Block",
       "job_title": "Staff Software Engineer, Cards",
       "location": "New York, NY, United States of America",
       "apply_link": "http://block.xyz/careers/jobs/5207148008?gh_jid=5207148008",
+      "posted_at": "2026-12-18T16:23:14-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5196194008",
+      "employer_name": "Block",
+      "job_title": "Staff Software Engineer, Cards",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008",
       "posted_at": "2026-12-18T16:23:14-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
