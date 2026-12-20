@@ -1,4 +1,25 @@
 {
-  "generated_at": "2026-12-19T21:55:49.376032+00:00",
-  "jobs": []
+  "generated_at": "2026-12-20T00:31:03.909380+00:00",
+  "jobs": [
+    {
+      "job_id": "greenhouse_scaleai_4665557005",
+      "employer_name": "Scale AI",
+      "job_title": "Infrastructure Software Engineer, Enterprise GenAI",
+      "location": "San Francisco, CA; New York, NY",
+      "apply_link": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005",
+      "posted_at": "2026-12-19T17:39:08-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_scaleai_4513943005",
+      "employer_name": "Scale AI",
+      "job_title": "Software Engineer, Enterprise AI",
+      "location": "New York, NY; San Francisco, CA",
+      "apply_link": "https://job-boards.greenhouse.io/scaleai/jobs/4513943005",
+      "posted_at": "2026-12-19T17:39:08-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    }
+  ]
 }
