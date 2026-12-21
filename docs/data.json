@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-21T19:42:36.489928+00:00",
+  "generated_at": "2026-12-21T22:22:11.005104+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_waymo_8347361",
+      "employer_name": "Waymo",
+      "job_title": "Senior Software Engineer, Fleet Optimization",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8347361",
+      "posted_at": "2026-12-21T17:19:12-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8502470",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Backend Engineer, GraphQL",
+      "location": "United States - Remote ",
+      "apply_link": "https://careers.airbnb.com/positions/8502470?gh_jid=8502470",
+      "posted_at": "2026-12-21T17:00:50-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5434325008",
+      "employer_name": "Block",
+      "job_title": "Senior Analytics Engineer, AI & DX Analytics",
+      "location": "New York, NY, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
+      "posted_at": "2026-12-21T15:46:43-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_block_5424561008",
+      "employer_name": "Block",
+      "job_title": "Senior Analytics Engineer, AI & DX Analytics",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5424561008?gh_jid=5424561008",
+      "posted_at": "2026-12-21T15:46:43-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_8506464",
+      "employer_name": "Airbnb",
+      "job_title": "Staff Software Engineer, Services and Experiences",
+      "location": "San Francisco, CA",
+      "apply_link": "https://careers.airbnb.com/positions/8506464?gh_jid=8506464",
+      "posted_at": "2026-12-21T15:30:09-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_airbnb_7998356",
       "employer_name": "Airbnb",
@@ -69,66 +119,6 @@
       "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8405793",
       "posted_at": "2026-12-21T12:08:29-05:00",
       "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258593",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer (L4)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "posted_at": "2026-12-21T10:29:33-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258589",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
-      "posted_at": "2026-12-21T10:29:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258587",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer (L3)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "posted_at": "2026-12-21T10:29:23-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258581",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer",
-      "location": "Remote - Ontario, Canada (DNU)",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
-      "posted_at": "2026-12-21T10:28:47-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8306655",
-      "employer_name": "MongoDB",
-      "job_title": "Senior Software Engineer",
-      "location": "Dublin, Ireland",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8306655",
-      "posted_at": "2026-12-21T09:40:15-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_8318745",
-      "employer_name": "Stripe",
-      "job_title": "Backend Engineer, Datalake",
-      "location": "Dublin",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=8318745",
-      "posted_at": "2026-12-21T09:31:58-05:00",
-      "category": "Other",
       "source": "greenhouse"
     }
   ]
