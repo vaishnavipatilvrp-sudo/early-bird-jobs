@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-22T20:41:02.154081+00:00",
+  "generated_at": "2026-12-22T23:42:54.951329+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_block_5515376008",
+      "employer_name": "Block",
+      "job_title": "Senior Software Engineer, Platform Hardening",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5515376008?gh_jid=5515376008",
+      "posted_at": "2026-12-22T15:53:58-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_stripe_7982720",
+      "employer_name": "Stripe",
+      "job_title": "Software Engineer, Secure Devices",
+      "location": "New York, New York ",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=7982720",
+      "posted_at": "2026-12-22T15:44:19-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_block_5515364008",
       "employer_name": "Block",
@@ -29,106 +49,6 @@
       "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
       "posted_at": "2026-12-22T14:26:38-05:00",
       "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_cloudflare_8312254",
-      "employer_name": "Cloudflare (bonus, not on your original list)",
-      "job_title": "Senior Software Engineer, Agentic Commerce",
-      "location": "In-Office",
-      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8312254?gh_jid=8312254",
-      "posted_at": "2026-12-22T12:27:39-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_cloudflare_8312256",
-      "employer_name": "Cloudflare (bonus, not on your original list)",
-      "job_title": "Software Engineer, Agentic Commerce",
-      "location": "In-Office",
-      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256",
-      "posted_at": "2026-12-22T12:27:39-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8996937002",
-      "employer_name": "Lyft",
-      "job_title": "Backend Engineer (m/f/d)",
-      "location": "Barcelona, Spain",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8996937002?gh_jid=8996937002",
-      "posted_at": "2026-12-22T11:26:43-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8996924002",
-      "employer_name": "Lyft",
-      "job_title": "Backend Engineer (m/f/d)",
-      "location": "Hamburg, Germany",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8996924002?gh_jid=8996924002",
-      "posted_at": "2026-12-22T11:25:36-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_coinbase_8509053",
-      "employer_name": "Coinbase",
-      "job_title": "Senior Software Engineer, Native Mobile",
-      "location": "Remote - Brazil",
-      "apply_link": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053",
-      "posted_at": "2026-12-22T11:06:45-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258593",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer (L4)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "posted_at": "2026-12-22T10:27:08-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258587",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer (L3)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "posted_at": "2026-12-22T10:26:59-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8337751",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Software Engineer, Proactive Security - Platform",
-      "location": "United States - Remote",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8337751",
-      "posted_at": "2026-12-22T10:17:11-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8168866",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Security Data Engineer",
-      "location": "United States - Remote",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
-      "posted_at": "2026-12-22T10:16:53-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8506755",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Software Engineer, Deploy Platform",
-      "location": "New York City, NY",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
-      "posted_at": "2026-12-22T10:13:53-05:00",
-      "category": "Software Engineer",
       "source": "greenhouse"
     }
   ]
