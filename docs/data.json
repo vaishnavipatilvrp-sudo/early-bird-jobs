@@ -1,34 +1,54 @@
 {
-  "generated_at": "2026-12-22T08:42:03.664165+00:00",
+  "generated_at": "2026-12-22T13:36:37.246433+00:00",
   "jobs": [
     {
-      "job_id": "ashby_openai_1f9c3666-82c8-45a7-8d4b-633a265ce996",
-      "employer_name": "OpenAI",
-      "job_title": "Data Scientist, Identity",
-      "location": "San Francisco",
-      "apply_link": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
-      "posted_at": "2026-12-22T04:52:16.716+00:00",
-      "category": "Data Scientist",
-      "source": "ashby"
-    },
-    {
-      "job_id": "greenhouse_twilio_8258593",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer (L4)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "posted_at": "2026-12-22T00:31:39-05:00",
-      "category": "ML / AI Engineer",
+      "job_id": "greenhouse_mongodb_8208074",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Enterprise Advanced",
+      "location": "Gurugram",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8208074",
+      "posted_at": "2026-12-22T08:01:22-05:00",
+      "category": "Software Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_twilio_8258587",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer (L3)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "posted_at": "2026-12-22T00:31:36-05:00",
-      "category": "ML / AI Engineer",
+      "job_id": "greenhouse_mongodb_8415284",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3- Atlas Clusters",
+      "location": "Gurugram",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+      "posted_at": "2026-12-22T06:53:33-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8306658",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3",
+      "location": "Dublin, Ireland",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8306658",
+      "posted_at": "2026-12-22T05:52:21-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8326871",
+      "employer_name": "MongoDB",
+      "job_title": "Senior Software Engineer",
+      "location": "Cork, Ireland; Dublin, Ireland",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8326871",
+      "posted_at": "2026-12-22T05:32:40-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8237571",
+      "employer_name": "MongoDB",
+      "job_title": "Senior Data Analyst",
+      "location": "Gurugram",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8237571",
+      "posted_at": "2026-12-22T03:58:56-05:00",
+      "category": "Data Analyst",
       "source": "greenhouse"
     }
   ]
