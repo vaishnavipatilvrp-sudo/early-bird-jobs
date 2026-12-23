@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-23T22:38:06.876376+00:00",
+  "generated_at": "2026-12-23T23:40:24.163931+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_anthropic_4970314008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, Infrastructure (Distributed Systems)",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/4970314008",
+      "posted_at": "2026-12-23T18:33:18-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_coinbase_8243517",
+      "employer_name": "Coinbase",
+      "job_title": "Senior Software Engineer, Backend (Retail Spot)",
+      "location": "Remote - Canada",
+      "apply_link": "https://www.coinbase.com/careers/positions/8243517?gh_jid=8243517",
+      "posted_at": "2026-12-23T18:32:48-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5478876008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff Software Engineer, Support Technology",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5478876008",
+      "posted_at": "2026-12-23T18:20:40-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_anthropic_5435665008",
       "employer_name": "Anthropic",
@@ -129,146 +159,6 @@
       "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8504748",
       "posted_at": "2026-12-23T12:42:19-05:00",
       "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8402429",
-      "employer_name": "Pinterest",
-      "job_title": "Sr. Software Engineer, Big Data, tvScientific",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
-      "posted_at": "2026-12-23T12:07:54-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8386360",
-      "employer_name": "Pinterest",
-      "job_title": "Principal Machine Learning Engineer, Ads Quality",
-      "location": "San Francisco, CA, US; Palo Alto, CA, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
-      "posted_at": "2026-12-23T12:07:48-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8354411",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Machine Learning Engineer, Ads Lightweight Ranking ",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8354411",
-      "posted_at": "2026-12-23T12:07:37-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8346516",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Machine Learning Engineer, Homefeed & Search Quality ",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8346516",
-      "posted_at": "2026-12-23T12:07:36-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8268923",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Machine Learning Engineer, Content Understanding ",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923",
-      "posted_at": "2026-12-23T12:07:24-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8209014",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Technical Program Manager, Data Engineering",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8209014",
-      "posted_at": "2026-12-23T12:06:37-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8055266",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Software Engineer, Serving Infrastructure",
-      "location": "Palo Alto, CA, US; San Francisco, CA, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266",
-      "posted_at": "2026-12-23T12:05:58-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8015504",
-      "employer_name": "Pinterest",
-      "job_title": "Sr. Manager, Machine Learning Engineering-Applied Research",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8015504",
-      "posted_at": "2026-12-23T12:05:52-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_8015346",
-      "employer_name": "Pinterest",
-      "job_title": " Staff Software, Engineering \u2013 Analytics Engineering, Core Data Science",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=8015346",
-      "posted_at": "2026-12-23T12:05:50-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_7990090",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Software Engineer, Edge",
-      "location": "Palo Alto, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=7990090",
-      "posted_at": "2026-12-23T12:05:49-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_7987856",
-      "employer_name": "Pinterest",
-      "job_title": "Staff Data Scientist, Trust and Safety",
-      "location": "San Francisco, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=7987856",
-      "posted_at": "2026-12-23T12:05:46-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_pinterest_7577227",
-      "employer_name": "Pinterest",
-      "job_title": "Sr. Staff Software Engineer, AI Platform",
-      "location": "Palo Alto, CA, US; Remote, US",
-      "apply_link": "https://www.pinterestcareers.com/jobs/?gh_jid=7577227",
-      "posted_at": "2026-12-23T12:05:41-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_mongodb_8487669",
-      "employer_name": "MongoDB",
-      "job_title": "Software Engineer 3, Atlas Growth",
-      "location": "Dublin, Ireland",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8487669",
-      "posted_at": "2026-12-23T11:48:47-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_cloudflare_8175615",
-      "employer_name": "Cloudflare (bonus, not on your original list)",
-      "job_title": "Principal Data Scientist, Detection",
-      "location": "Hybrid",
-      "apply_link": "https://boards.greenhouse.io/cloudflare/jobs/8175615?gh_jid=8175615",
-      "posted_at": "2026-12-23T11:42:45-05:00",
-      "category": "Data Scientist",
       "source": "greenhouse"
     }
   ]
