@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-22T23:42:54.951329+00:00",
+  "generated_at": "2026-12-23T01:58:23.609382+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_databricks_8967979002",
+      "employer_name": "Databricks",
+      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-22T20:22:16-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8476928",
+      "employer_name": "Twilio",
+      "job_title": "Software Engineer (L3)",
+      "location": "Remote - US",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+      "posted_at": "2026-12-22T19:58:03-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8931449002",
+      "employer_name": "Databricks",
+      "job_title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+      "location": "Maryland; Virginia; Washington, D.C.",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+      "posted_at": "2026-12-22T19:48:41-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8927749002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Software Engineer, Agentic Applications",
+      "location": "Mountain View, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
+      "posted_at": "2026-12-22T19:47:10-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8829053002",
+      "employer_name": "Databricks",
+      "job_title": "Senior Software Engineer, Digital Employee Experience",
+      "location": "San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002",
+      "posted_at": "2026-12-22T19:37:08-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8829039002",
+      "employer_name": "Databricks",
+      "job_title": "Software Engineer, Infrastructure",
+      "location": "Mountain View, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002",
+      "posted_at": "2026-12-22T19:36:53-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8716192002",
+      "employer_name": "Databricks",
+      "job_title": "Staff Developer Advocate, AI and Machine Learning",
+      "location": "San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002",
+      "posted_at": "2026-12-22T19:23:27-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8692516002",
+      "employer_name": "Databricks",
+      "job_title": "Staff Software Engineer \u2013 Genie One Mobile & Desktop",
+      "location": "Mountain View, California; San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002",
+      "posted_at": "2026-12-22T19:22:55-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8612865002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Security Software Engineer - Agentic Security Engineering",
+      "location": "Remote - California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002",
+      "posted_at": "2026-12-22T19:18:48-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_twilio_8131089",
+      "employer_name": "Twilio",
+      "job_title": "Software Engineer, (P2)",
+      "location": "Remote - US",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
+      "posted_at": "2026-12-22T19:16:57-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8493170002",
+      "employer_name": "Databricks",
+      "job_title": "Sr Software Engineer, Infrastructure",
+      "location": "San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002",
+      "posted_at": "2026-12-22T19:14:50-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8410762002",
+      "employer_name": "Databricks",
+      "job_title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
+      "posted_at": "2026-12-22T19:12:19-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_7807722002",
+      "employer_name": "Databricks",
+      "job_title": "Senior Staff Software Engineer - App and Partner Ecosystem",
+      "location": "Seattle, Washington",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=7807722002",
+      "posted_at": "2026-12-22T18:59:06-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8575251002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "location": "Bellevue, Washington; Seattle, Washington",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002",
+      "posted_at": "2026-12-22T18:59:06-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8575248002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "location": "Mountain View, California; San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+      "posted_at": "2026-12-22T18:59:06-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_block_5515376008",
       "employer_name": "Block",
@@ -29,26 +179,6 @@
       "apply_link": "http://block.xyz/careers/jobs/5515364008?gh_jid=5515364008",
       "posted_at": "2026-12-22T15:14:23-05:00",
       "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_block_5461961008",
-      "employer_name": "Block",
-      "job_title": "Senior Software Engineer, Developer Experience",
-      "location": "Bay Area, CA, United States of America",
-      "apply_link": "http://block.xyz/careers/jobs/5461961008?gh_jid=5461961008",
-      "posted_at": "2026-12-22T14:47:01-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_waymo_8508232",
-      "employer_name": "Waymo",
-      "job_title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
-      "location": "Mountain View, California",
-      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
-      "posted_at": "2026-12-22T14:26:38-05:00",
-      "category": "ML / AI Engineer",
       "source": "greenhouse"
     }
   ]
