@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-23T23:40:24.163931+00:00",
+  "generated_at": "2026-12-24T05:08:50.919120+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_block_5481625008",
+      "employer_name": "Block",
+      "job_title": "Senior Machine Learning Engineer, Platform",
+      "location": "Bay Area, CA, United States of America",
+      "apply_link": "http://block.xyz/careers/jobs/5481625008?gh_jid=5481625008",
+      "posted_at": "2026-12-24T00:00:23-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7716341",
+      "employer_name": "Airbnb",
+      "job_title": "Machine Learning Engineer, Assistance Engineering",
+      "location": "Beijing, China",
+      "apply_link": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
+      "posted_at": "2026-12-23T23:17:52-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_airbnb_7975743",
+      "employer_name": "Airbnb",
+      "job_title": "Senior Machine Learning Engineer, Assistance Engineering",
+      "location": "Beijing, China",
+      "apply_link": "https://careers.airbnb.com/positions/7975743?gh_jid=7975743",
+      "posted_at": "2026-12-23T23:17:22-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5119468008",
+      "employer_name": "Anthropic",
+      "job_title": "Staff+ Software Engineer, People Products",
+      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5119468008",
+      "posted_at": "2026-12-23T20:53:18-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5389305008",
+      "employer_name": "Anthropic",
+      "job_title": "Software Engineer, Education",
+      "location": "San Francisco, CA",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5389305008",
+      "posted_at": "2026-12-23T20:23:16-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5198108008",
+      "employer_name": "Anthropic",
+      "job_title": "Research Engineer, Machine Learning (RL Velocity)",
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
+      "posted_at": "2026-12-23T19:47:24-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_anthropic_5198074008",
+      "employer_name": "Anthropic",
+      "job_title": "Research Engineer, Machine Learning (RL Velocity)",
+      "location": "London, UK",
+      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+      "posted_at": "2026-12-23T19:47:24-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_anthropic_4970314008",
       "employer_name": "Anthropic",
@@ -28,136 +98,6 @@
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5478876008",
       "posted_at": "2026-12-23T18:20:40-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5435665008",
-      "employer_name": "Anthropic",
-      "job_title": "Senior+ Software Engineer, Legal Tech",
-      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5435665008",
-      "posted_at": "2026-12-23T17:35:20-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5436293008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Account Abuse (Machine Learning)",
-      "location": "San Francisco, CA | New York City, NY",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5436293008",
-      "posted_at": "2026-12-23T17:35:19-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5419869008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, ML Inference Path",
-      "location": "San Francisco, CA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
-      "posted_at": "2026-12-23T17:35:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5419868008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, ML Sampling Path",
-      "location": "San Francisco, CA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5419868008",
-      "posted_at": "2026-12-23T17:35:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5477379008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Safeguards Evals ",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5477379008",
-      "posted_at": "2026-12-23T17:35:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5505736008",
-      "employer_name": "Anthropic",
-      "job_title": "Staff+ Software Engineer, Safeguards Model Releases",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
-      "posted_at": "2026-12-23T17:35:19-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_anthropic_5265365008",
-      "employer_name": "Anthropic",
-      "job_title": "Research Engineer, Life Sciences",
-      "location": "San Francisco, CA",
-      "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/5265365008",
-      "posted_at": "2026-12-23T17:34:43-05:00",
-      "category": "Other",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8979067002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Rider",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
-      "posted_at": "2026-12-23T15:29:55-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_doordashusa_8263774",
-      "employer_name": "DoorDash",
-      "job_title": "Software Engineer, Intern - Labs (Summer 2027)",
-      "location": "San Francisco, CA",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
-      "posted_at": "2026-12-23T15:28:05-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_twilio_8476928",
-      "employer_name": "Twilio",
-      "job_title": "Software Engineer (L3)",
-      "location": "Remote - US",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
-      "posted_at": "2026-12-23T14:47:25-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_stripe_8470904",
-      "employer_name": "Stripe",
-      "job_title": "Staff Software Engineer, Network Primitives",
-      "location": "New York, NY",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=8470904",
-      "posted_at": "2026-12-23T14:24:28-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_waymo_8508232",
-      "employer_name": "Waymo",
-      "job_title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
-      "location": "Mountain View, California",
-      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
-      "posted_at": "2026-12-23T14:10:49-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_waymo_8504748",
-      "employer_name": "Waymo",
-      "job_title": "Software Engineer, Motion Control",
-      "location": "Mountain View, CA, USA",
-      "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8504748",
-      "posted_at": "2026-12-23T12:42:19-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
     }
