@@ -1,324 +1,34 @@
 {
-  "generated_at": "2026-12-29T09:21:22.385015+00:00",
+  "generated_at": "2026-12-29T17:44:48.670822+00:00",
   "jobs": [
     {
-      "job_id": "greenhouse_lyft_8743513002",
-      "employer_name": "Lyft",
-      "job_title": "Android Software Engineer, Lyft Urban Solutions",
-      "location": "Montreal, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
+      "job_id": "greenhouse_twilio_8258593",
+      "employer_name": "Twilio",
+      "job_title": "Staff Machine Learning Engineer (L4)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+      "posted_at": "2026-12-29T10:26:02-05:00",
+      "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_lyft_8662205002",
-      "employer_name": "Lyft",
-      "job_title": "Data Engineer",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
+      "job_id": "greenhouse_twilio_8258587",
+      "employer_name": "Twilio",
+      "job_title": "Machine Learning Engineer (L3)",
+      "location": "Remote - India",
+      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+      "posted_at": "2026-12-29T10:25:52-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_doordashusa_8168866",
+      "employer_name": "DoorDash",
+      "job_title": "Senior Security Data Engineer",
+      "location": "United States - Remote",
+      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
+      "posted_at": "2026-12-29T09:22:02-05:00",
       "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8971624002",
-      "employer_name": "Lyft",
-      "job_title": "Data Engineer - Corporate Data, Analytics & AI ",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8979257002",
-      "employer_name": "Lyft",
-      "job_title": "Data Engineer, Safety & Customer Care",
-      "location": "Mexico City, Mexico",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8856443002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Algorithms - Dynamic Pricing",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8986952002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Algorithms - Integrity & Identity",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8733597002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist - Algorithms, Mapping",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8733597002?gh_jid=8733597002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8908005002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Algorithms - Pricing - Rider Engagement",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8995781002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Causal Inference - Lyft Go",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8995808002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Causal Inference - Lyft Go",
-      "location": "New York, NY",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8982327002",
-      "employer_name": "Lyft",
-      "job_title": "Data Scientist, Causal Inference - Offerings",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8684440002",
-      "employer_name": "Lyft",
-      "job_title": "Machine Learning Engineer, Safety and Customer Care AI",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8684440002?gh_jid=8684440002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8817974002",
-      "employer_name": "Lyft",
-      "job_title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8806580002",
-      "employer_name": "Lyft",
-      "job_title": "Senior AI Software Engineer, Risk - Insurance Claims Management",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8806969002",
-      "employer_name": "Lyft",
-      "job_title": "Senior AI Software Engineer, Risk - Insurance Claims Management",
-      "location": "Seattle, WA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8938458002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Data Scientist, Autonomous Vehicles",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8603653002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Machine Learning Engineer, Recommendations",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8603653002?gh_jid=8603653002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8795875002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Data Pipelines",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8795875002?gh_jid=8795875002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8927340002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
-      "location": "Seattle, WA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8927340002?gh_jid=8927340002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8927263002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8927263002?gh_jid=8927263002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8857056002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Foundational Infrastructure & Networking",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8857056002?gh_jid=8857056002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8982342002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, iOS",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8445493002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Lyft Business",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8445493002?gh_jid=8445493002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8693500002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Places and Search",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8693500002?gh_jid=8693500002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8979067002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Rider",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8831430002",
-      "employer_name": "Lyft",
-      "job_title": "Senior Software Engineer, Rider",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8797819002",
-      "employer_name": "Lyft",
-      "job_title": "Software Engineer Intern, Frontend (Summer 2027)",
-      "location": "Mexico City, Mexico",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8797859002",
-      "employer_name": "Lyft",
-      "job_title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8802332002",
-      "employer_name": "Lyft",
-      "job_title": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "ML / AI Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8982346002",
-      "employer_name": "Lyft",
-      "job_title": "Software Engineer, Risk - Accident Reporting",
-      "location": "Toronto, Canada",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8989165002",
-      "employer_name": "Lyft",
-      "job_title": "Staff Data Scientist, Rider Experience",
-      "location": "New York, NY",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
-      "source": "greenhouse"
-    },
-    {
-      "job_id": "greenhouse_lyft_8988738002",
-      "employer_name": "Lyft",
-      "job_title": "Staff Data Scientist, Rider Experience",
-      "location": "San Francisco, CA",
-      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
-      "posted_at": "2026-12-29T04:19:27-05:00",
-      "category": "Data Scientist",
       "source": "greenhouse"
     }
   ]
