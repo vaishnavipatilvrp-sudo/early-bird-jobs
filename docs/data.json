@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-29T21:43:33.891001+00:00",
+  "generated_at": "2026-12-29T23:11:27.312280+00:00",
   "jobs": [
+    {
+      "job_id": "greenhouse_databricks_8967979002",
+      "employer_name": "Databricks",
+      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
+      "posted_at": "2026-12-29T17:28:51-05:00",
+      "category": "Data Engineer",
+      "source": "greenhouse"
+    },
     {
       "job_id": "greenhouse_stripe_8333074",
       "employer_name": "Stripe",
@@ -32,21 +42,21 @@
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_mongodb_8406857",
-      "employer_name": "MongoDB",
-      "job_title": "Software Engineer 3, Agentic Integrations",
-      "location": "Ontario",
-      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
-      "posted_at": "2026-12-29T13:00:27-05:00",
-      "category": "Software Engineer",
-      "source": "greenhouse"
-    },
-    {
       "job_id": "greenhouse_mongodb_8406812",
       "employer_name": "MongoDB",
       "job_title": "Software Engineer 3, Agentic Integrations",
       "location": "United States",
       "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
+      "posted_at": "2026-12-29T13:00:27-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8406857",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Agentic Integrations",
+      "location": "Ontario",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
       "posted_at": "2026-12-29T13:00:27-05:00",
       "category": "Software Engineer",
       "source": "greenhouse"
