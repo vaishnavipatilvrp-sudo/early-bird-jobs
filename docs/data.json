@@ -1,34 +1,64 @@
 {
-  "generated_at": "2026-12-29T17:46:14.290072+00:00",
+  "generated_at": "2026-12-29T21:43:33.891001+00:00",
   "jobs": [
     {
-      "job_id": "greenhouse_twilio_8258593",
-      "employer_name": "Twilio",
-      "job_title": "Staff Machine Learning Engineer (L4)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-      "posted_at": "2026-12-29T10:26:02-05:00",
+      "job_id": "greenhouse_stripe_8333074",
+      "employer_name": "Stripe",
+      "job_title": "Master's Machine Learning Engineer, Intern",
+      "location": "San Francisco, New York City, Seattle",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=8333074",
+      "posted_at": "2026-12-29T16:06:37-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_twilio_8258587",
-      "employer_name": "Twilio",
-      "job_title": "Machine Learning Engineer (L3)",
-      "location": "Remote - India",
-      "apply_link": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-      "posted_at": "2026-12-29T10:25:52-05:00",
+      "job_id": "greenhouse_stripe_8328662",
+      "employer_name": "Stripe",
+      "job_title": "PhD Machine Learning Engineer, Intern",
+      "location": "San Francisco, New York City, Seattle",
+      "apply_link": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "posted_at": "2026-12-29T16:06:29-05:00",
       "category": "ML / AI Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_doordashusa_8168866",
-      "employer_name": "DoorDash",
-      "job_title": "Senior Security Data Engineer",
-      "location": "United States - Remote",
-      "apply_link": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866",
-      "posted_at": "2026-12-29T09:22:02-05:00",
+      "job_id": "greenhouse_lyft_8662205002",
+      "employer_name": "Lyft",
+      "job_title": "Data Engineer",
+      "location": "Toronto, Canada",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
+      "posted_at": "2026-12-29T13:08:44-05:00",
       "category": "Data Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8406857",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Agentic Integrations",
+      "location": "Ontario",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8406857",
+      "posted_at": "2026-12-29T13:00:27-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8406812",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Agentic Integrations",
+      "location": "United States",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
+      "posted_at": "2026-12-29T13:00:27-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_mongodb_8348102",
+      "employer_name": "MongoDB",
+      "job_title": "Software Engineer 3, Agentic Integrations",
+      "location": "New York City",
+      "apply_link": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
+      "posted_at": "2026-12-29T13:00:27-05:00",
+      "category": "Software Engineer",
       "source": "greenhouse"
     }
   ]
