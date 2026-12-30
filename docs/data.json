@@ -1,34 +1,44 @@
 {
-  "generated_at": "2026-12-30T00:12:55.368496+00:00",
+  "generated_at": "2026-12-30T05:16:57.807960+00:00",
   "jobs": [
     {
-      "job_id": "greenhouse_databricks_8967979002",
-      "employer_name": "Databricks",
-      "job_title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
-      "location": "United States",
-      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002",
-      "posted_at": "2026-12-29T17:28:51-05:00",
-      "category": "Data Engineer",
+      "job_id": "greenhouse_lyft_9003096002",
+      "employer_name": "Lyft",
+      "job_title": "Data Scientist",
+      "location": "Seattle, WA",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002",
+      "posted_at": "2026-12-29T19:50:54-05:00",
+      "category": "Data Scientist",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_stripe_8333074",
-      "employer_name": "Stripe",
-      "job_title": "Master's Machine Learning Engineer, Intern",
-      "location": "San Francisco, New York City, Seattle",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=8333074",
-      "posted_at": "2026-12-29T16:06:37-05:00",
-      "category": "ML / AI Engineer",
+      "job_id": "greenhouse_lyft_9003112002",
+      "employer_name": "Lyft",
+      "job_title": "Software Engineer",
+      "location": "New York, NY",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002",
+      "posted_at": "2026-12-29T19:48:07-05:00",
+      "category": "Software Engineer",
       "source": "greenhouse"
     },
     {
-      "job_id": "greenhouse_stripe_8328662",
-      "employer_name": "Stripe",
-      "job_title": "PhD Machine Learning Engineer, Intern",
-      "location": "San Francisco, New York City, Seattle",
-      "apply_link": "https://stripe.com/jobs/search?gh_jid=8328662",
-      "posted_at": "2026-12-29T16:06:29-05:00",
-      "category": "ML / AI Engineer",
+      "job_id": "greenhouse_lyft_9003104002",
+      "employer_name": "Lyft",
+      "job_title": "Software Engineer",
+      "location": "San Francisco, CA",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002",
+      "posted_at": "2026-12-29T19:36:09-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_lyft_9003091002",
+      "employer_name": "Lyft",
+      "job_title": "Software Engineer",
+      "location": "San Francisco, CA",
+      "apply_link": "https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002",
+      "posted_at": "2026-12-29T19:16:23-05:00",
+      "category": "Software Engineer",
       "source": "greenhouse"
     }
   ]
