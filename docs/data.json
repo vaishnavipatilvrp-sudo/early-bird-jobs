@@ -1,4 +1,215 @@
 {
-  "generated_at": "2027-01-01T23:26:14.791247+00:00",
-  "jobs": []
+  "generated_at": "2027-01-02T00:30:11.034442+00:00",
+  "jobs": [
+    {
+      "job_id": "greenhouse_databricks_8829053002",
+      "employer_name": "Databricks",
+      "job_title": "Senior Software Engineer, Digital Employee Experience",
+      "location": "San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002",
+      "posted_at": "2027-01-01T19:29:32-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8829039002",
+      "employer_name": "Databricks",
+      "job_title": "Software Engineer, Infrastructure",
+      "location": "Mountain View, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002",
+      "posted_at": "2027-01-01T19:28:52-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8784103002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Specialist Solutions Architect -AI&ML Engineer",
+      "location": "Israel",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8784103002",
+      "posted_at": "2027-01-01T19:15:19-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8782216002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
+      "location": "Belgrade, Serbia; Munich, Germany; Z\u00fcrich, Switzerland",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002",
+      "posted_at": "2027-01-01T19:15:05-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8716192002",
+      "employer_name": "Databricks",
+      "job_title": "Staff Developer Advocate, AI and Machine Learning",
+      "location": "San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002",
+      "posted_at": "2027-01-01T19:11:53-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8692516002",
+      "employer_name": "Databricks",
+      "job_title": "Staff Software Engineer \u2013 Genie One Mobile & Desktop",
+      "location": "Mountain View, California; San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002",
+      "posted_at": "2027-01-01T19:11:11-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8679982002",
+      "employer_name": "Databricks",
+      "job_title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+      "location": "Bengaluru, India",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+      "posted_at": "2027-01-01T19:10:06-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8612865002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Security Software Engineer - Agentic Security Engineering",
+      "location": "Remote - California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002",
+      "posted_at": "2027-01-01T19:04:41-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8574655002",
+      "employer_name": "Databricks",
+      "job_title": "AI Engineer - FDE (Forward Deployed Engineer)",
+      "location": "Seoul, South Korea",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002",
+      "posted_at": "2027-01-01T19:02:22-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8569392002",
+      "employer_name": "Databricks",
+      "job_title": "Senior AI Engineer - FDE (Forward Deployed Engineer)",
+      "location": "Tokyo, Japan",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569392002",
+      "posted_at": "2027-01-01T19:00:06-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8493170002",
+      "employer_name": "Databricks",
+      "job_title": "Sr Software Engineer, Infrastructure",
+      "location": "San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002",
+      "posted_at": "2027-01-01T18:56:41-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8462016002",
+      "employer_name": "Databricks",
+      "job_title": "Forward Deployed Engineer - full Stack",
+      "location": "Amsterdam, Netherlands",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462016002",
+      "posted_at": "2027-01-01T18:55:20-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8410762002",
+      "employer_name": "Databricks",
+      "job_title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
+      "location": "United States",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
+      "posted_at": "2027-01-01T18:52:15-05:00",
+      "category": "ML / AI Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8892970002",
+      "employer_name": "Databricks",
+      "job_title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "location": "Remote - France",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+      "posted_at": "2027-01-01T18:51:30-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8892971002",
+      "employer_name": "Databricks",
+      "job_title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "location": "Remote - Germany",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+      "posted_at": "2027-01-01T18:51:30-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8403943002",
+      "employer_name": "Databricks",
+      "job_title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "location": "Remote - United Kingdom",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
+      "posted_at": "2027-01-01T18:51:30-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8892968002",
+      "employer_name": "Databricks",
+      "job_title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "location": "Remote - Sweden",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+      "posted_at": "2027-01-01T18:51:30-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8892965002",
+      "employer_name": "Databricks",
+      "job_title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "location": "Amsterdam, Netherlands",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+      "posted_at": "2027-01-01T18:51:30-05:00",
+      "category": "Other",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_7807722002",
+      "employer_name": "Databricks",
+      "job_title": "Senior Staff Software Engineer - App and Partner Ecosystem",
+      "location": "Seattle, Washington",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=7807722002",
+      "posted_at": "2027-01-01T18:31:01-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8575251002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "location": "Bellevue, Washington; Seattle, Washington",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002",
+      "posted_at": "2027-01-01T18:31:01-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    },
+    {
+      "job_id": "greenhouse_databricks_8575248002",
+      "employer_name": "Databricks",
+      "job_title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "location": "Mountain View, California; San Francisco, California",
+      "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+      "posted_at": "2027-01-01T18:31:01-05:00",
+      "category": "Software Engineer",
+      "source": "greenhouse"
+    }
+  ]
 }
